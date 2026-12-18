@@ -1,0 +1,188 @@
+name: Build Nova APK
+
+# Builds the app on GitHub's computers, so you don't need Android Studio.
+# Works two ways:
+#   1. the whole Nova folder is in the repository, or
+#   2. only Nova-Dragon.zip (or Nova.zip) is uploaded to the repository root, which is easiest from a phone.
+#      The workflow then unzips it, saves the unzipped Nova folder into your repository, removes the zip, and builds.
+# Download the finished APK from the Actions tab -> the run -> Artifacts:
+#   * Nova-Dragon-debug.apk (or -release.apk) is the APK itself. Tap it to download and install, no unzipping.
+#   * Nova-Dragon-APK is the same APK inside a zip.
+
+on:
+  push:
+    branches: [main, master]
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write # lets the workflow save the unzipped files into your repository
+    env:
+      # All optional. Add them under Settings -> Secrets and variables -> Actions.
+      KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+      NOVA_KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+      NOVA_KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+      NOVA_KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+      VT_API_KEY: ${{ secrets.VT_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Unzip and find the project
+        id: where
+        shell: bash
+        run: |
+          # 1. The project is already at the top of the repository.
+          if [ -f settings.gradle.kts ]; then
+            echo "dir=." >> "$GITHUB_OUTPUT"
+            echo "Project folder: ."
+            exit 0
+          fi
+
+          # 2. A zip is waiting at the top of the repository: unzip it.
+          zip=$(ls -1 -- *.zip 2>/dev/null | head -n 1 || true)
+          if [ -n "$zip" ]; then
+            echo "Unzipping $zip"
+            rm -rf _src
+            mkdir -p _src
+            unzip -q "$zip" -d _src
+            found=$(find _src -name settings.gradle.kts -print -quit)
+            if [ -z "$found" ]; then
+              echo "::error::That zip has no settings.gradle.kts inside it."
+              exit 1
+            fi
+            src=$(dirname "$found")
+            name=$(basename "$src")
+            case "$name" in ""|.*|_*) name=Nova ;; esac
+
+            if [ "$GITHUB_EVENT_NAME" != "pull_request" ] && [ "$GITHUB_REF_TYPE" = "branch" ]; then
+              # Save the unzipped project into the repository (replacing any older copy) and remove the zip.
+              rm -rf "$name"
+              cp -a "$src" "$name"
+              rm -rf "$name/.github" _src
+              git config user.name "github-actions[bot]"
+              git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+              git rm -q -- "$zip"
+              git add -A -f -- "$name"
+              git commit -q -m "Unzip $zip into $name/"
+              git push origin "HEAD:$GITHUB_REF_NAME" \
+                || echo "::warning::Could not save the unzipped files into the repository. The build carries on anyway."
+              dir="$name"
+            else
+              dir="$src"
+            fi
+          else
+            # 3. No zip: use the folder that was unzipped earlier.
+            found=$(find . -maxdepth 3 -name settings.gradle.kts -not -path "./_src/*" -not -path "./.git/*" -print -quit)
+            if [ -z "$found" ]; then
+              echo "::error::No Android project found. Upload the Nova folder, or just its .zip file, to the root of this repository."
+              exit 1
+            fi
+            dir=$(dirname "$found")
+            dir=${dir#./}
+          fi
+
+          echo "dir=$dir" >> "$GITHUB_OUTPUT"
+          echo "Project folder: $dir"
+
+      # Warns if the Gradle wrapper file isn't an official Gradle one. It reports but doesn't stop the build.
+      - uses: gradle/actions/wrapper-validation@v4
+        continue-on-error: true
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      # Without your own signing key, reuse one debug key between runs so new builds can update old installs.
+      # GitHub may clear this cache after a week of no builds; if an update then says "App not installed",
+      # uninstall the old Nova first, or add your own key (see README).
+      - name: Keep the debug signing key between builds
+        if: env.KEYSTORE_BASE64 == ''
+        uses: actions/cache@v4
+        with:
+          path: ~/.android/debug.keystore
+          key: nova-debug-keystore-v1
+
+      - name: Prepare your signing key
+        if: env.KEYSTORE_BASE64 != ''
+        shell: bash
+        run: |
+          echo "$KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/nova.jks"
+          echo "NOVA_KEYSTORE=$RUNNER_TEMP/nova.jks" >> "$GITHUB_ENV"
+
+      - name: Make gradlew executable
+        shell: bash
+        run: chmod +x "${{ steps.where.outputs.dir }}/gradlew"
+
+      - name: Unit tests
+        working-directory: ${{ steps.where.outputs.dir }}
+        run: ./gradlew testDebugUnitTest --stacktrace
+
+      - name: Build signed release APK
+        if: env.KEYSTORE_BASE64 != ''
+        working-directory: ${{ steps.where.outputs.dir }}
+        run: ./gradlew assembleRelease --stacktrace
+
+      - name: Build debug APK
+        if: env.KEYSTORE_BASE64 == ''
+        working-directory: ${{ steps.where.outputs.dir }}
+        run: ./gradlew assembleDebug --stacktrace
+
+      - name: Collect the APK
+        shell: bash
+        run: |
+          mkdir -p dist
+          find "${{ steps.where.outputs.dir }}/app/build/outputs/apk" -name '*.apk' | while read -r f; do
+            cp "$f" "dist/Nova-Dragon-$(basename "$f" | sed 's/^app-//')"
+          done
+          ls -la dist
+
+      # The APK on its own, not zipped. On a phone, open the run, tap it under Artifacts and install.
+      - name: Upload the APK itself
+        continue-on-error: true
+        uses: actions/upload-artifact@v7
+        with:
+          path: dist/*.apk
+          archive: false
+          if-no-files-found: error
+
+      # The same APK inside a zip (the release job below uses this one).
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Nova-Dragon-APK
+          path: dist/*.apk
+          if-no-files-found: error
+
+  # Pushing a tag like v1.1 also attaches the APK to a GitHub Release.
+  release:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: Nova-Dragon-APK
+          path: dist
+      - name: Publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1 \
+            || gh release create "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --title "$GITHUB_REF_NAME" --generate-notes
+          gh release upload "$GITHUB_REF_NAME" dist/*.apk --repo "$GITHUB_REPOSITORY" --clobber
