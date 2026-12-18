@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The dragon's eye: Nova's icon. Designed in Figma on a 512 grid, scaled to sit inside the adaptive-icon safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+    <group
+        android:pivotX="256"
+        android:pivotY="256"
+        android:scaleX="0.76"
+        android:scaleY="0.76">
+        <!-- ember glow: three faint, widening strokes -->
+        <path
+            android:pathData="M56 256C145 128 367 128 456 256C367 384 145 384 56 256Z"
+            android:strokeAlpha="0.05"
+            android:strokeColor="#FFFF6A1F"
+            android:strokeLineJoin="round"
+            android:strokeWidth="48" />
+        <path
+            android:pathData="M56 256C145 128 367 128 456 256C367 384 145 384 56 256Z"
+            android:strokeAlpha="0.09"
+            android:strokeColor="#FFFF6A1F"
+            android:strokeLineJoin="round"
+            android:strokeWidth="32" />
+        <path
+            android:pathData="M56 256C145 128 367 128 456 256C367 384 145 384 56 256Z"
+            android:strokeAlpha="0.16"
+            android:strokeColor="#FFFF6A1F"
+            android:strokeLineJoin="round"
+            android:strokeWidth="20" />
+        <!-- the eye -->
+        <path
+            android:fillColor="#FFB3261E"
+            android:pathData="M56 256C145 128 367 128 456 256C367 384 145 384 56 256Z"
+            android:strokeColor="#FFFF6A1F"
+            android:strokeLineJoin="round"
+            android:strokeWidth="10" />
+        <!-- iris -->
+        <path android:pathData="M256 343C293.555 343 324 304.049 324 256C324 207.951 293.555 169 256 169C218.445 169 188 207.951 188 256C188 304.049 218.445 343 256 343Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:endX="188"
+                    android:endY="343"
+                    android:startX="188"
+                    android:startY="169"
+                    android:type="linear">
+                    <item
+                        android:color="#FFFFC24B"
+                        android:offset="0" />
+                    <item
+                        android:color="#FFFF9F1C"
+                        android:offset="1" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <!-- slit pupil and highlight -->
+        <path
+            android:fillColor="#FF120404"
+            android:pathData="M256 177C263 205 273 232 273 256C273 280 263 307 256 335C249 307 239 280 239 256C239 232 249 205 256 177Z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M229 221C234.523 221 239 216.523 239 211C239 205.477 234.523 201 229 201C223.477 201 219 205.477 219 211C219 216.523 223.477 221 229 221Z" />
+    </group>
+</vector>
