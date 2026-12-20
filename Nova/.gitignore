@@ -1,0 +1,20 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# Signing keys must never be committed
+*.jks
+*.keystore
+keystore.properties
+
+# Build output and scratch folders
+/dist/
+/_src/
+*.apk

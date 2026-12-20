@@ -1,0 +1,1365 @@
+answer the call	call_answer	0.998201	0.997774	
+pick it up	call_answer	0.937386	0.882494	
+accept the incoming call	call_answer	0.995975	0.995300	
+take the call	call_answer	0.995508	0.993607	
+hang up the call	call_end	0.996992	0.996123	
+reject the call	call_end	0.994740	0.993570	
+cut it	call_end	0.808683	0.638715	
+end this conversation	call_end	0.999592	0.999521	
+put the call on speaker	speaker_on	0.998268	0.997824	
+turn on speakerphone	speaker_on	0.993982	0.990126	
+i want everyone to hear this call	speaker_on	0.998626	0.998262	
+loudspeaker	speaker_on	0.968711	0.940626	
+turn off the speaker	speaker_off	0.998263	0.997554	
+take the call off speaker	speaker_off	0.994931	0.994008	
+switch to the earpiece	speaker_off	0.999012	0.998886	
+disable speakerphone	speaker_off	0.996785	0.995797	
+give mom a ring	call	0.999644	0.999537	name=mom
+ring dad up	call	0.998596	0.997989	name=dad
+talk to priya	call	0.735245	0.673225	name=priya
+can i speak with the doctor	call	0.951076	0.923893	name=doctor
+text mom saying i will be late	sms	0.978403	0.959722	msg=i will be late;name=mom
+send a message to priya that i am on my way	sms	0.994941	0.993809	msg=i am on my way;name=priya
+let rahul know by text that dinner is ready	sms	0.980893	0.976929	msg=dinner is ready;name=rahul
+drop dad a line saying call me back	sms	0.913984	0.887058	msg=call me back;name=dad
+whatsapp mom saying i will be late	whatsapp	0.998848	0.998512	msg=i will be late;name=mom
+open my whatsapp chat with priya	whatsapp	0.997692	0.997015	name=priya
+message rahul on whatsapp	whatsapp	0.996492	0.994316	name=rahul
+send a whatsapp to dad that dinner is ready	whatsapp	0.981726	0.976904	msg=dinner is ready;name=dad
+open whatsapp	whatsapp	0.999564	0.999355	
+launch the camera app	photo	0.996922	0.996320	
+take me to youtube	open_app	0.993814	0.991466	app=youtube
+use instagram	none	0.971621	0.949815	
+search for cheap flights to goa	search_web	0.992155	0.989854	query=cheap flights to goa
+google how to tie a tie	search_web	0.999618	0.999537	query=how to tie a tie
+look up the latest cricket score	search_web	0.997610	0.997133	query=latest cricket score
+find out about dengue symptoms	search_web	0.985073	0.983006	query=dengue symptoms
+navigate to the airport	navigate	0.574185	0.165552	place=the airport
+how do i get to india gate	navigate	0.976870	0.973661	place=india gate
+take me to my college	navigate	0.992288	0.989179	place=my college
+go to the railway station	navigate	0.997971	0.997735	place=the railway station
+find a petrol pump near me	nearby	0.999093	0.998982	place=petrol pump
+nearest atm	nearby	0.996271	0.993196	place=atm
+where can i find a pharmacy nearby	nearby	0.996289	0.995348	place=pharmacy
+i need a good restaurant around here	nearby	0.995534	0.994811	place=restaurant
+whats the weather like	weather	0.998383	0.997665	
+is it going to rain today	weather	0.989582	0.987020	
+do i need an umbrella	note	0.771818	0.628386	note=umbrella
+weather in mumbai	weather	0.986245	0.979867	city=mumbai
+whats the weather tomorrow	weather_tomorrow	0.996452	0.996002	
+will it rain tomorrow	weather_tomorrow	0.997204	0.996254	
+tomorrows forecast for delhi	weather_tomorrow	0.994429	0.992443	city=delhi
+do i need a jacket tomorrow	weather_tomorrow	0.957991	0.939543	
+tell me about black holes	wiki	0.996291	0.994335	topic=black holes
+what do you know about albert einstein	wiki	0.999595	0.999540	topic=albert einstein
+know about the roman empire	wiki	0.999759	0.999716	topic=the roman empire
+explain photosynthesis to me	wiki	0.529857	0.066855	topic=photosynthesis
+switch on the torch	torch_on	0.984194	0.978677	
+i cant see anything in here	torch_on	0.967648	0.958383	
+light up the room	torch_on	0.979360	0.974745	
+flash light on	torch_on	0.997197	0.995156	
+switch off the torch	torch_off	0.992873	0.990610	
+i dont need the light anymore	torch_off	0.998314	0.997888	
+flash light off	torch_off	0.998650	0.998359	
+kill the flashlight	torch_off	0.992636	0.989255	
+turn on wifi	wifi	0.998242	0.997527	
+my wifi is not working	wifi	0.998423	0.997632	
+connect me to a wifi network	wifi	0.996701	0.995831	
+wifi settings	wifi	0.996320	0.995137	
+turn on bluetooth	bluetooth	0.981588	0.971384	
+pair my headphones	bluetooth	0.997157	0.995651	
+bluetooth is not working	bluetooth	0.996630	0.996273	
+connect to the bluetooth speaker	bluetooth	0.997996	0.997520	
+turn on mobile data	mobile_data	0.996745	0.995381	
+switch off cellular data	mobile_data	0.994440	0.991048	
+my mobile data is not working	mobile_data	0.995001	0.993384	
+enable 4g	mobile_data	0.996709	0.995111	
+put the phone in airplane mode	airplane	0.998366	0.998217	
+flight mode on	airplane	0.997900	0.996591	
+i am boarding a flight	airplane	0.997702	0.997115	
+disable airplane mode	airplane	0.999087	0.998929	
+turn on the hotspot	hotspot	0.999388	0.999294	
+share my internet with my laptop	hotspot	0.999166	0.998962	
+tethering settings	hotspot	0.996341	0.995050	
+switch off hotspot	hotspot	0.997825	0.996860	
+turn on location	location_settings	0.998788	0.998385	
+gps is not working	location_settings	0.993367	0.992228	
+switch off gps	location_settings	0.988495	0.986768	
+location settings	location_settings	0.994568	0.993430	
+turn on battery saver	battery_saver	0.992470	0.988705	
+save my battery	battery_saver	0.996691	0.995767	
+power saving mode	battery_saver	0.998620	0.998359	
+extend my battery life	battery_saver	0.676254	0.558137	
+turn on do not disturb	dnd_on	0.996991	0.995806	
+dont let anyone disturb me	dnd_on	0.993752	0.992731	
+enable dnd	dnd_on	0.994751	0.993183	
+silence all notifications	dnd_on	0.994163	0.991775	
+turn off do not disturb	dnd_off	0.978618	0.967321	
+disable dnd	dnd_off	0.981645	0.972158	
+allow notifications again	dnd_off	0.997640	0.996750	
+stop dont disturb mode	dnd_off	0.606990	0.224229	
+put the phone on silent	mode_silent	0.999209	0.998987	
+keep my phone quiet	mode_silent	0.990973	0.985055	
+silent mode	mode_silent	0.992941	0.988501	
+turn off the ringer	mode_silent	0.978475	0.959757	
+put the phone on vibrate	mode_vibrate	0.998133	0.997966	
+vibration mode	mode_vibrate	0.995976	0.995342	
+make my phone vibrate only	mode_vibrate	0.998739	0.998594	
+switch to vibrate	mode_vibrate	0.999015	0.998865	
+put the phone in normal mode	mode_normal	0.991487	0.988558	
+take my phone off silent	mode_normal	0.985096	0.973075	
+ringer on	mode_normal	0.580745	0.238568	
+general mode	mode_normal	0.997328	0.996603	
+turn it up	vol_up	0.940836	0.908893	
+make it louder	vol_up	0.927777	0.902695	
+i cant hear the music	vol_up	0.999432	0.999323	
+the sound is too low	vol_up	0.991424	0.987002	
+turn it down	vol_down	0.990678	0.983513	
+make it quieter	vol_down	0.995217	0.993910	
+its too loud	vol_down	0.991584	0.985892	
+the volume is too high	vol_down	0.959816	0.933873	
+maximum volume	vol_max	0.902890	0.831719	
+full blast	vol_max	0.996612	0.995863	
+set the volume to max	vol_max	0.988226	0.985709	
+turn it up all the way	vol_max	0.934766	0.912495	
+minimum volume	vol_min	0.997364	0.996689	
+lowest volume	vol_min	0.994527	0.992806	
+set the sound to the lowest	vol_min	0.997169	0.996301	
+make it barely audible	vol_min	0.994798	0.993814	
+mute the sound	mute	0.999743	0.999595	
+turn the volume off	mute	0.994639	0.992349	
+set it to mute	mute	0.996603	0.994887	
+i dont want any sound	mute	0.992110	0.988849	
+unmute	unmute	0.998522	0.997763	
+take it off mute	unmute	0.987017	0.979931	
+bring the sound back	unmute	0.995725	0.993643	
+turn the sound back on	unmute	0.999453	0.999281	
+increase the brightness	bri_up	0.973939	0.970037	
+make the screen brighter	bri_up	0.997566	0.996874	
+the screen is too dark	bri_up	0.843178	0.709531	
+i cant see the display	bri_up	0.991557	0.984619	
+decrease the brightness	bri_down	0.951823	0.929854	
+dim the screen	bri_down	0.964027	0.945607	
+the screen is too bright	bri_down	0.994516	0.990349	
+my eyes hurt from the screen	bri_down	0.991921	0.990212	
+maximum brightness	bri_max	0.996585	0.995895	
+set the brightness to full	bri_max	0.997050	0.996398	
+make the screen as bright as possible	bri_max	0.996466	0.994559	
+full brightness	bri_max	0.999175	0.999062	
+minimum brightness	bri_min	0.997105	0.996604	
+dim the screen as much as possible	bri_min	0.998474	0.997847	
+lowest brightness	bri_min	0.992375	0.990266	
+set the brightness to the lowest	bri_min	0.988150	0.984708	
+automatic brightness	bri_auto	0.994557	0.991220	
+let the phone adjust the brightness by itself	bri_auto	0.998095	0.997885	
+turn on adaptive brightness	bri_auto	0.951530	0.913279	
+set the brightness to auto	bri_auto	0.998731	0.998617	
+whats the battery level	battery	0.990647	0.986672	
+how much charge do i have	battery	0.997893	0.997691	
+is my phone charging	battery	0.999335	0.999170	
+do i need to charge my phone	battery	0.999139	0.998993	
+how much ram is free	ram	0.998868	0.998634	
+check my ram	ram	0.992664	0.990069	
+is my memory full	ram	0.993145	0.989628	
+how much memory does my phone have	ram	0.995835	0.994590	
+how much storage is left	storage	0.996155	0.994112	
+check my free space	storage	0.997725	0.997485	
+is my storage full	storage	0.998885	0.998564	
+am i running out of space	storage	0.997391	0.996979	
+am i online	online_check	0.352947	0.080276	
+is my internet working	online_check	0.996441	0.994753	
+do i have a network connection	online_check	0.997417	0.996804	
+check my connection	online_check	0.937972	0.917489	
+what phone is this	phone_model	0.805432	0.755072	
+which android version am i using	phone_model	0.999253	0.999123	
+tell me my phone model	phone_model	0.987224	0.982219	
+what device do i have	phone_model	0.989075	0.983369	
+whats the time	time	0.998090	0.997770	
+tell me the time	time	0.997547	0.997100	
+do you know what time it is	time	0.941481	0.890936	
+how late is it	time	0.998619	0.998432	
+what is todays date	date	0.999021	0.998924	
+which day is it today	date	0.999364	0.999252	
+what year is it	date	0.993300	0.991499	
+tell me the date	date	0.995473	0.994381	
+take a picture	photo	0.996782	0.995766	
+open the camera	photo	0.891496	0.811409	
+click a photo	photo	0.990086	0.981870	
+snap a pic	photo	0.999917	0.999853	
+take a selfie	selfie	0.997335	0.996055	
+open the front camera	selfie	0.995882	0.995167	
+click a picture of me	selfie	0.863963	0.736917	
+selfie mode	selfie	0.997459	0.996842	
+record a video	video	0.999567	0.999445	
+start recording	video	0.981579	0.979341	
+open video mode	video	0.999022	0.998724	
+film this	video	0.999223	0.999128	
+resume the music	media_play	0.976637	0.967168	
+put on some tunes	media_play	0.999221	0.999018	
+continue playing	media_play	0.998783	0.997998	
+unpause	media_play	0.990281	0.981493	
+pause the song	media_pause	0.997420	0.997156	
+stop the music	media_pause	0.991390	0.984955	
+pause it	media_pause	0.999071	0.998902	
+turn off the music	media_pause	0.993913	0.990595	
+next song	media_next	0.999372	0.999265	
+skip this track	media_next	0.996933	0.996196	
+i dont like this song	media_next	0.713152	0.457111	
+play something else	media_next	0.998579	0.998232	
+previous song	media_prev	0.996776	0.995696	
+go back to the last track	media_prev	0.998439	0.997845	
+play the previous song again	media_prev	0.993067	0.991434	
+replay that song	media_play	0.446414	0.194532	
+play kesariya	media_play_query	0.996250	0.993227	query=kesariya
+put on some lofi beats	media_play	0.501443	0.250949	
+hear taylor swift	media_play_query	0.998339	0.997736	query=taylor swift
+play old hindi songs on youtube	media_play_query	0.965200	0.933056	query=old hindi songs
+set a timer for 10 minutes	timer	0.999495	0.999414	dur=10 minutes
+start a countdown of 5 minutes	timer	0.993893	0.992169	dur=5 minutes
+egg timer for 7 minutes	timer	0.997615	0.997359	dur=7 minutes
+let me know when 20 minutes are over	timer	0.993812	0.992323	dur=20 minutes
+set an alarm for 6 am	alarm	0.989522	0.983868	time=6 am
+wake me up at 7 30	alarm	0.999994	0.999992	time=at 7 30
+get me up tomorrow morning	calendar_tomorrow	0.531537	0.111745	
+i need to wake up at 5	alarm	0.998356	0.997458	time=at 5
+remind me to call mom at 6 pm	remind	0.994708	0.992579	task=call mom;time=at 6 pm
+set a reminder to take medicine tomorrow morning	remind	0.983059	0.977885	task=take medicine;time=tomorrow morning
+dont let me forget to pay the rent	remind	0.996311	0.995006	task=pay the rent
+alert me about the meeting in 30 minutes	remind	0.980793	0.969686	task=the meeting;time=in 30 minutes
+take a note buy milk on the way home	note	0.994445	0.992306	note=buy milk on the way home
+jot down the keys are in the blue drawer	note	0.985688	0.981045	note=the keys are in the blue drawer
+remember that locker code is 4 7 2 9	note	0.993384	0.990733	note=locker code is 4 7 2 9
+save this in my notes parking spot b 12	note	0.994386	0.992452	note=parking spot b 12
+add milk to my shopping list	shop_add	0.996787	0.995912	item=milk
+put eggs and bread on the grocery list	shop_add	0.960192	0.925351	item=eggs and bread
+we ran out of sugar add it to my shopping list	shop_add	0.999611	0.999530	item=sugar
+i need to buy rice add it to the shopping list	shop_add	0.999248	0.999109	item=rice
+add call the plumber to my to do list	todo_add	0.999418	0.999322	item=call the plumber
+put pay electricity bill on my todo list	todo_add	0.996659	0.995229	item=pay electricity bill
+create a task to finish report	todo_add	0.939471	0.896547	item=finish report
+i need to book train tickets add it to my to do list	todo_add	0.994935	0.993609	item=book train tickets
+remove milk from my shopping list	shop_remove	0.973377	0.958199	item=milk
+cross off eggs from the grocery list	shop_remove	0.999081	0.998943	item=eggs
+i bought bread so take it off my shopping list	shop_remove	0.998885	0.998779	item=bread
+i dont need sugar on my list anymore	shop_remove	0.486270	0.325610	item=sugar
+remove call the plumber from my to do list	todo_remove	0.993232	0.991706	item=call the plumber
+i finished the report so cross it off my todo list	todo_remove	0.967267	0.952928	item=the report
+mark wash the car as done on my task list	todo_remove	0.995138	0.994113	item=wash the car
+delete book train tickets from the to do list	todo_remove	0.653322	0.313170	item=book train tickets
+read my shopping list	shop_read	0.941854	0.910325	
+what is on my grocery list	shop_read	0.996389	0.995858	
+what do i need to buy	shop_read	0.881160	0.830270	
+do i have anything on the shopping list	shop_read	0.997006	0.996421	
+read my to do list	todo_read	0.903445	0.818240	
+what tasks do i have	todo_read	0.993024	0.988257	
+what is left to do	todo_read	0.994530	0.992295	
+show me my task list	todo_read	0.993784	0.991196	
+read my notes	notes_read	0.854705	0.735690	
+what notes do i have	notes_read	0.955037	0.947684	
+show me the latest note	notes_read	0.985110	0.978005	
+what did i ask you to remember	notes_read	0.992226	0.985673	
+show my alarms	alarms_show	0.997947	0.997457	
+what alarms have i set	alarms_show	0.998680	0.998545	
+is my alarm on	alarms_show	0.999193	0.998818	
+when does my next alarm go off	alarms_show	0.998347	0.997837	
+show my timers	timers_show	0.999607	0.999446	
+which timers are running	timers_show	0.995225	0.994316	
+how much time is left on the timer	timers_show	0.986552	0.981435	
+cancel my timer	timer	0.588376	0.248369	
+what are my reminders	reminders_read	0.998531	0.998205	
+do i have any reminders	reminders_read	0.998196	0.997862	
+read my reminders	reminders_read	0.875660	0.761435	
+what am i supposed to do today	reminders_read	0.946752	0.906154	
+what is on my calendar	calendar_today	0.991745	0.990130	
+do i have any meetings today	calendar_today	0.994623	0.993274	
+how is my day looking	calendar_today	0.995594	0.994486	
+am i free this afternoon	calendar_today	0.987107	0.980192	
+what is on my calendar tomorrow	calendar_tomorrow	0.997314	0.997001	
+do i have any meetings tomorrow	calendar_tomorrow	0.995263	0.994295	
+read tomorrows schedule	calendar_tomorrow	0.991473	0.987995	
+am i free tomorrow	calendar_tomorrow	0.979057	0.968634	
+add an event dentist appointment tomorrow at 5	event_add	0.996679	0.996075	event=dentist appointment tomorrow at 5
+schedule a meeting with the landlord at 5 pm	event_add	0.996388	0.995695	event=meeting with the landlord at 5 pm
+put lunch with priya tomorrow at 1 on my calendar	event_add	0.995683	0.994941	event=lunch with priya tomorrow at 1
+i have an interview at 11 am add it to my calendar	event_add	0.997693	0.997248	event=at 11 am
+go back	scr_back	0.998699	0.997807	
+take me to the previous screen	scr_back	0.988038	0.983712	
+press the back button	scr_back	0.998665	0.998448	
+i opened the wrong page go back	scr_back	0.996513	0.995743	
+go home	scr_home	0.998093	0.996962	
+take me to the home screen	scr_home	0.998853	0.998621	
+close this app	scr_home	0.560540	0.457494	
+home screen	scr_home	0.998384	0.998165	
+show recent apps	scr_recents	0.992550	0.991008	
+switch to the last app	scr_recents	0.836919	0.707888	
+what apps are running	scr_recents	0.999446	0.999367	
+open the app switcher	scr_recents	0.979940	0.973210	
+open the notification panel	scr_notifs	0.998388	0.998005	
+pull down the notification bar	scr_notifs	0.998876	0.998722	
+show the notification shade	scr_notifs	0.997921	0.997462	
+swipe down the status bar	scr_notifs	0.992656	0.990761	
+read my notifications	scr_notifs	0.940778	0.918041	
+do i have any new notifications	notif_read	0.996872	0.996074	
+what did i miss	notif_read	0.998319	0.997370	
+any new alerts on my phone	notif_read	0.957818	0.940130	
+open quick settings	scr_quick	0.999445	0.999371	
+show the control panel	scr_quick	0.998972	0.998684	
+pull down the quick settings panel	scr_quick	0.999555	0.999431	
+where are the toggles	scr_quick	0.994672	0.993347	
+lock the screen	scr_lock	0.988718	0.983195	
+turn off the display	scr_lock	0.730814	0.642907	
+put the phone to sleep	scr_lock	0.638603	0.331367	
+lock my phone now	scr_lock	0.998837	0.998582	
+take a screenshot	scr_shot	0.914712	0.843189	
+capture this screen	scr_shot	0.846151	0.699337	
+save this page as a picture	scr_shot	0.698096	0.403208	
+screenshot	scr_shot	0.997832	0.997271	
+scroll down	scr_scroll_down	0.999885	0.999867	
+show me more	scr_scroll_down	0.633589	0.470363	
+go further down	scr_scroll_down	0.999080	0.998505	
+next page	scr_scroll_down	0.998319	0.997749	
+scroll up	scr_scroll_up	0.997564	0.995684	
+go back to the top	scr_scroll_up	0.999481	0.999343	
+show me what is above	scr_scroll_up	0.968087	0.963096	
+previous page	scr_back	0.844781	0.697593	
+read the screen	scr_read	0.363057	0.137928	
+what is on my screen	scr_read	0.634845	0.409019	
+tell me what is written on this page	scr_read	0.999392	0.999298	
+i cant read this please read it out	scr_read	0.978027	0.973520	
+tell me a joke	joke	0.997971	0.997427	
+make me laugh	joke	0.999571	0.999497	
+i am bored cheer me up	joke	0.768999	0.645706	
+say something funny	joke	0.999716	0.999628	
+tell me a fun fact	fact	0.999660	0.999612	
+give me some trivia	fact	0.991313	0.989880	
+tell me something interesting i dont know	fact	0.976349	0.970354	
+did you know anything cool	fact	0.995699	0.995023	
+flip a coin	coin	0.999595	0.999500	
+heads or tails	coin	0.998146	0.997921	
+toss a coin for me	coin	0.998618	0.998349	
+settle this with a coin	coin	0.998552	0.998302	
+roll a dice	dice	0.997138	0.996532	
+throw the dice for me	dice	0.993905	0.989590	
+give me a random number from 1 to 6	dice	0.999091	0.998820	
+dice	dice	0.983832	0.976525	
+hola	greet	0.998424	0.997957	
+whats up nova	greet	0.974994	0.964132	
+hello again	greet	0.996403	0.994994	
+good to see you	greet	0.997967	0.996814	
+how are you doing	how_are_you	0.999937	0.999919	
+hows it going	how_are_you	0.998881	0.998492	
+are you okay	how_are_you	0.991152	0.986704	
+how has your day been	how_are_you	0.981479	0.974372	
+much appreciated	thanks	0.998875	0.998444	
+great job nova	thanks	0.996321	0.995700	
+thats exactly what i needed	thanks	0.996950	0.995324	
+you are the best	thanks	0.463429	0.158617	
+who are you	who_are_you	0.998145	0.997690	
+what is your name	who_are_you	0.996469	0.994829	
+are you a robot	who_are_you	0.992577	0.988383	
+who made you	who_are_you	0.964820	0.934870	
+what can you do	help	0.999161	0.998803	
+help me use you	help	0.998948	0.998766	
+what commands can i use	help	0.999667	0.999611	
+i dont know what to ask	help	0.998725	0.998575	
+repeat that	repeat	0.996748	0.995277	
+what did you just say	repeat	0.785061	0.739841	
+say it again	repeat	0.999534	0.999477	
+i didnt catch that	repeat	0.998414	0.997950	
+forget about it	dismiss	0.970225	0.959332	
+leave it	none	0.998327	0.998154	
+i changed my mind	dismiss	0.999469	0.999396	
+be quiet	dismiss	0.999211	0.998997	
+open dragon shield	shield_open	0.999315	0.999048	
+scan this apk for viruses	shield_open	0.998452	0.998059	
+is this app safe	shield_open	0.961307	0.937429	
+launch the virus scanner	shield_open	0.997747	0.997550	
+scan the link i copied	shield_clip	0.998525	0.998285	
+is the link i copied safe	shield_clip	0.998195	0.997685	
+check my clipboard	shield_clip	0.994714	0.992983	
+someone sent me a link is it a scam	shield_clip	0.998365	0.998195	
+stop listening	stop_listening	0.997557	0.996401	
+go to sleep nova	stop_listening	0.950479	0.931608	
+turn off the wake word	stop_listening	0.993066	0.989502	
+i dont want you listening all the time	stop_listening	0.996774	0.995960	
+who invented the telephone	none	0.998872	0.998832	
+why is the sky blue	none	0.992126	0.991566	
+how tall is mount everest	none	0.993166	0.988667	
+i am so tired today	none	0.999440	0.999360	
+do you like music	none	0.359578	0.063468	
+what is your favourite colour	none	0.996670	0.996158	
+my brother called me yesterday	none	0.987422	0.984364	
+i bought a new torch	joke	0.263657	0.058898	
+order a pizza for dinner	none	0.981187	0.976943	
+turn on the fan	none	0.999084	0.998914	
+change my wallpaper	none	0.987069	0.985137	
+restart the phone	none	0.921071	0.872588	
+uh	shop_remove	0.167565	0.029561	
+okay	dismiss	0.248212	0.183273	
+turn it on	none	0.986433	0.982288	
+the weather was lovely yesterday	none	0.977736	0.968155	
+i took a selfie at the party yesterday	none	0.988951	0.987932	
+send an email to rahul	none	0.975888	0.969165	
+book a taxi to the airport	none	0.961015	0.953208	
+wipe all my notes	none	0.999203	0.998983	
+capital of france	none	0.996863	0.996746	
+i forgot my charger at home	none	0.998400	0.998200	
+what a lovely morning	none	0.995610	0.994192	
+she texted me last night	none	0.988743	0.987318	
+pay the electricity bill online	remind	0.769475	0.626853	task=the electricity bill
+install instagram	none	0.998897	0.998572	
+how do i cook pasta	none	0.999297	0.999194	
+delete all my photos	none	0.993508	0.993002	
+welcome back to my channel	none	0.999692	0.999675	
+and then he said that it was time to go	none	0.995606	0.993389	
+i need to sleep	scr_lock	0.591066	0.312862	
+tomorrow is my birthday	calendar_tomorrow	0.149571	0.018337	
+you are so slow	none	0.991943	0.990986	
+who won the world cup	none	0.983728	0.972080	
+how many days are in a year	none	0.997407	0.996969	
+post a photo on instagram	none	0.992630	0.991734	
+block this number	none	0.899978	0.869546	
+download a movie	shield_open	0.815967	0.680736	
+i set an alarm yesterday and it did not ring	none	0.537761	0.399088	
+the volume of work is huge this week	none	0.634800	0.584197	
+my phone is very expensive	none	0.960155	0.953788	
+tell the plumber to come tomorrow	calendar_tomorrow	0.546457	0.317979	
+play it	none	0.772515	0.672407	
+go ahead	scr_scroll_down	0.968403	0.954345	
+cook	none	0.999942	0.999926	
+are we there yet	time	0.434053	0.278468	
+what time does the shop open	none	0.326094	0.141343	
+this song is really nice	none	0.696289	0.519783	
+remind me	none	0.999708	0.999575	
+make it bigger	none	0.999333	0.999310	
+shut down the computer	none	0.983635	0.970018	
+buy a car	remind	0.871931	0.799317	task=car
+a rose by any other name	none	0.783314	0.724238	
+the light in my room is broken	none	0.672211	0.565824	
+he is calling his friend	none	0.437835	0.310374	
+text books are expensive	none	0.999379	0.999327	
+alarm clocks are old fashioned	alarms_show	0.530385	0.172751	
+attend the phone	call_answer	0.998151	0.997956	
+pick up the call	call_answer	0.999194	0.999009	
+yes receive it	call_answer	0.998414	0.998169	
+let me answer this call	call_answer	0.983347	0.978688	
+my phone is ringing pick it up	call_answer	0.991029	0.990132	
+grab the call	call_answer	0.996232	0.993416	
+disconnect the call	call_end	0.994459	0.993561	
+decline the incoming call	call_end	0.996461	0.995950	
+i dont want to talk to him	call_end	0.976998	0.973010	
+drop the call	call_end	0.466871	0.003875	
+cut the line	call_end	0.985519	0.978297	
+hang up now	call_end	0.996872	0.996090	
+switch to the loud speaker	speaker_on	0.963559	0.929056	
+enable speaker mode	speaker_on	0.996415	0.996002	
+go on speaker	speaker_on	0.996216	0.994938	
+let the others hear the call	speaker_on	0.987486	0.985403	
+speakerphone on	speaker_on	0.983940	0.971745	
+set the call to speaker	speaker_on	0.997514	0.996103	
+speakerphone off	speaker_off	0.850322	0.707764	
+make the call private	speaker_off	0.994291	0.991038	
+stop loudspeaker	speaker_off	0.989919	0.985333	
+go back to the normal receiver	speaker_off	0.996508	0.995714	
+put the phone off speaker	speaker_off	0.996439	0.995162	
+i dont need speaker anymore	speaker_off	0.995274	0.993631	
+get rahul on the phone	call	0.966560	0.960921	name=rahul
+dial up uncle raj	call	0.999244	0.998956	name=uncle raj
+i need to call my boss now	call	0.992322	0.990933	name=my boss
+put me through to amit	call	0.998084	0.997600	name=amit
+make a call to sneha	call	0.999292	0.999105	name=sneha
+phone neha di	call	0.932851	0.873811	name=neha di
+shoot a text to neha saying happy birthday	sms	0.985558	0.982978	msg=happy birthday;name=neha
+message uncle raj that the meeting got postponed	sms	0.992188	0.989353	msg=the meeting got postponed;name=uncle raj
+write a message for sneha saying see you tomorrow	sms	0.711718	0.479875	msg=see you tomorrow;name=sneha
+text amit i reached home	none	0.809244	0.633077	
+inform boss via sms that i am running late	sms	0.994745	0.993305	msg=i am running late;name=boss
+send an sms to didi saying thanks	sms	0.999195	0.999084	msg=thanks;name=didi
+ping neha on whats app saying see you tomorrow	whatsapp	0.978868	0.974748	msg=see you tomorrow;name=neha
+chat with amit on whatsapp	whatsapp	0.998689	0.998306	name=amit
+drop uncle raj a whatsapp	whatsapp	0.998263	0.998080	name=uncle raj
+tell sneha through whatsapp that i reached home	whatsapp	0.989927	0.987957	msg=i reached home;name=sneha
+go to my whats app conversation with didi	whatsapp	0.982557	0.971234	name=didi
+text boss on whatsapp	whatsapp	0.992961	0.990712	name=boss
+fire up spotify	open_app	0.746368	0.643500	app=spotify
+bring up my gmail	none	0.737851	0.496181	
+switch to the calculator	open_app	0.951114	0.923210	app=calculator
+get google maps up	open_app	0.991394	0.986862	app=google maps
+jump to netflix	open_app	0.973140	0.951958	app=netflix
+i need to check zomato	open_app	0.972019	0.953610	app=zomato
+find me best budget laptops	search_web	0.980097	0.963093	query=best budget laptops
+do a search for pizza recipe	search_web	0.999388	0.999286	query=pizza recipe
+show me results for ipl points table	search_web	0.995961	0.994514	query=ipl points table
+browse online for online yoga classes	search_web	0.998088	0.997464	query=online yoga classes
+lookup gold rate today	search_web	0.999458	0.999305	query=gold rate today
+check the web for visa requirements for dubai	search_web	0.998435	0.998113	query=visa requirements for dubai
+guide me to central mall	navigate	0.999080	0.998957	place=central mall
+give me directions to koramangala	navigate	0.999306	0.999202	place=koramangala
+set the destination to phoenix mall	navigate	0.999132	0.999068	place=phoenix mall
+which way is the stadium	navigate	0.871679	0.792072	place=the stadium
+drive me to bandra west	navigate	0.994911	0.991727	place=bandra west
+show me the fastest route to jaipur	navigate	0.987881	0.985571	place=jaipur
+is there a hospital close by	nearby	0.976698	0.971526	place=hospital
+show me coffee shops around me	nearby	0.798826	0.663967	place=coffee shops
+where is the closest bank	nearby	0.977328	0.970199	place=bank
+looking for a gym near my location	nearby	0.959684	0.934742	place=gym
+get me the nearest supermarket	nearby	0.981343	0.973540	place=supermarket
+any bakery nearby	nearby	0.995302	0.994716	place=bakery
+how hot is it outside	weather	0.939378	0.930661	
+tell me the forecast for london	weather	0.879509	0.797162	city=london
+should i carry a jacket tonight	weather	0.708400	0.623121	
+delhi temperature	weather	0.997811	0.997324	city=delhi
+will it be cloudy later in pune	none	0.575447	0.284954	
+give me the weather update	weather	0.998639	0.998341	
+how cold will it be tomorrow in shimla	weather_tomorrow	0.996798	0.996348	city=shimla
+weather for the next day	weather_tomorrow	0.982494	0.975121	
+is it going to be sunny tomorrow	weather_tomorrow	0.992994	0.991149	
+tomorrow temperature in goa	weather_tomorrow	0.996663	0.995425	city=goa
+tell me tomorrows weather	weather_tomorrow	0.989579	0.987418	
+should i carry an umbrella tomorrow	weather_tomorrow	0.982873	0.974910	
+give me some facts about mount everest	wiki	0.896922	0.805893	topic=mount everest
+brief me on machine learning	wiki	0.996777	0.995750	topic=machine learning
+history of the taj mahal	wiki	0.999197	0.998981	topic=the taj mahal
+learn more about volcanoes	wiki	0.998349	0.998097	topic=volcanoes
+describe the solar system briefly	wiki	0.908296	0.821884	topic=the solar system
+tell me the story of mahatma gandhi	wiki	0.997957	0.997463	topic=mahatma gandhi
+fire up my phone light	torch_on	0.982225	0.976601	
+its pitch black around here	nearby	0.410764	0.313675	place=black
+give me some light	torch_on	0.997706	0.996921	
+turn the torch on	torch_on	0.996396	0.995203	
+enable the flashlight	torch_on	0.981327	0.975881	
+lets have the led light on	torch_on	0.997621	0.996292	
+shut off the torch	torch_off	0.996018	0.995388	
+enough light now	torch_off	0.990254	0.989048	
+put the phone light out	torch_off	0.996450	0.993758	
+disable my flashlight	torch_off	0.993851	0.992233	
+no more torch	torch_off	0.986401	0.983288	
+turn the led light off	torch_off	0.997370	0.996736	
+switch off the wi fi	wifi	0.994229	0.993031	
+show me available wifi networks	wifi	0.997618	0.997311	
+i need to join a wifi network	wifi	0.994877	0.994354	
+toggle wireless	wifi	0.961772	0.937289	
+take me to the wifi page	wifi	0.983436	0.979376	
+wifi keeps disconnecting	wifi	0.998274	0.997747	
+switch off the blue tooth	bluetooth	0.990228	0.984339	
+pair my earbuds	bluetooth	0.998825	0.998615	
+show me bluetooth devices	bluetooth	0.996870	0.996361	
+enable bluetooth	bluetooth	0.997297	0.997043	
+my airpods wont connect	bluetooth	0.969896	0.942892	
+look for nearby bluetooth devices	bluetooth	0.999019	0.998855	
+use my sim data	mobile_data	0.996535	0.995196	
+data connection settings	mobile_data	0.992956	0.991311	
+switch on the mobile internet	mobile_data	0.997311	0.996643	
+toggle the cellular	mobile_data	0.989594	0.985471	
+my 5g is off	mobile_data	0.791604	0.620282	
+go online with my data	mobile_data	0.997538	0.996696	
+switch on aeroplane mode	airplane	0.998610	0.998218	
+set my phone to flight mode	airplane	0.991648	0.987026	
+im about to take off	airplane	0.997610	0.997168	
+turn off flight mode	airplane	0.999232	0.998970	
+disable all wireless connections	airplane	0.978689	0.960579	
+airplane mode settings	airplane	0.998103	0.997898	
+start a mobile hotspot	hotspot	0.999631	0.999479	
+share my data with a friend	hotspot	0.999366	0.999205	
+my laptop needs internet	hotspot	0.996878	0.995088	
+enable portable hotspot	hotspot	0.997419	0.996933	
+hotspot password	hotspot	0.991709	0.984813	
+tether my pc to my phone	hotspot	0.999507	0.999348	
+enable location services	location_settings	0.999035	0.998894	
+my location seems wrong	location_settings	0.997990	0.997566	
+let maps use my location	location_settings	0.997072	0.996445	
+disable gps	location_settings	0.997600	0.997209	
+show me the location options	location_settings	0.991083	0.987360	
+improve gps accuracy	location_settings	0.998949	0.998834	
+switch off low power mode	battery_saver	0.998151	0.997933	
+make my battery last longer	battery_saver	0.997275	0.996720	
+enable power saver	battery_saver	0.998060	0.997859	
+battery saving settings	battery_saver	0.988725	0.985871	
+reduce battery usage	battery_saver	0.985856	0.981638	
+put the phone in power saving mode	battery_saver	0.994120	0.993149	
+switch on dont disturb mode	dnd_on	0.987282	0.976874	
+i want no interruptions for a while	dnd_on	0.998647	0.998377	
+activate focus mode	dnd_on	0.980683	0.970110	
+let me concentrate	dnd_on	0.998295	0.997444	
+block all notifications	dnd_on	0.991392	0.987487	
+i need some peace from notifications	dnd_on	0.948067	0.925219	
+switch off focus mode	dnd_off	0.973759	0.950629	
+i am free now let calls through	dnd_off	0.997912	0.996361	
+exit do not disturb	dnd_off	0.991857	0.987197	
+bring back my notifications	scr_notifs	0.809503	0.641422	
+end dnd	dnd_off	0.987746	0.984874	
+let people reach me again	dnd_off	0.999039	0.998698	
+set my phone to silence	mode_silent	0.997091	0.995685	
+no ringtone today	mode_silent	0.998274	0.997861	
+make the phone noiseless	mode_silent	0.998401	0.998182	
+im in a meeting keep it silent	mode_silent	0.921654	0.893109	
+switch the sound profile to silent	mode_silent	0.893644	0.807592	
+disable the ringing	mode_silent	0.973575	0.951511	
+set the ringer profile to vibrate	mode_vibrate	0.992886	0.991327	
+dont ring just buzz	mode_vibrate	0.997443	0.996796	
+keep my phone buzzing instead of ringing	mode_vibrate	0.778176	0.704010	
+enable vibrate mode	mode_vibrate	0.996436	0.995141	
+vibrate only	mode_vibrate	0.964121	0.929447	
+let calls vibrate	mode_vibrate	0.991706	0.985888	
+switch the phone to ring mode	mode_normal	0.998867	0.998303	
+let my phone ring again	mode_normal	0.995758	0.992699	
+get the phone out of vibrate mode	mode_normal	0.998887	0.998301	
+restore the ringtone	mode_normal	0.982282	0.971457	
+back to normal sound profile	mode_normal	0.997669	0.996644	
+i want the phone to ring normally	mode_normal	0.998890	0.998545	
+pump the volume higher	vol_up	0.999597	0.999492	
+bump up the sound a little	vol_up	0.996799	0.995313	
+this is barely audible	vol_min	0.729210	0.504984	
+increase the volume	vol_up	0.996745	0.994649	
+raise the audio a bit	vol_up	0.998504	0.998162	
+its very quiet	vol_up	0.983199	0.979076	
+tone the sound down	vol_down	0.992095	0.989606	
+bring the music down a notch	vol_down	0.996613	0.995848	
+this is hurting my ears	vol_down	0.997991	0.997329	
+reduce the volume	vol_down	0.998378	0.997950	
+lessen the audio	vol_down	0.996796	0.995889	
+its deafening in here	none	0.720415	0.667360	
+crank the sound to the top	vol_max	0.991822	0.987442	
+as loud as it goes	vol_max	0.996455	0.995567	
+volume at 100 percent	vol_max	0.984800	0.975075	
+max out the volume	vol_max	0.991942	0.989115	
+put the audio at the highest level	vol_max	0.996655	0.995938	
+give me the loudest volume	vol_max	0.983415	0.972522	
+bring the volume all the way down	vol_min	0.668118	0.355746	
+as quiet as possible	vol_min	0.986903	0.980591	
+put the audio at the minimum	vol_min	0.989184	0.984930	
+whisper quiet	vol_min	0.999679	0.999590	
+drop the sound to 0	vol_min	0.993548	0.989848	
+keep it nearly silent	vol_min	0.948545	0.913478	
+mute everything	mute	0.985231	0.981387	
+cut the audio	media_pause	0.988794	0.982125	
+put this on mute	mute	0.996113	0.995498	
+no volume	mute	0.996978	0.996285	
+silence the speaker	mute	0.366521	0.122862	
+switch the sound off	mute	0.969373	0.954449	
+unmute the speaker	unmute	0.782350	0.691578	
+restore the volume	unmute	0.997566	0.997028	
+hear it again	unmute	0.319801	0.160241	
+get the audio back	unmute	0.987311	0.977572	
+switch the sound on	unmute	0.979645	0.974254	
+cancel mute	unmute	0.999475	0.999323	
+bump up my screen light	bri_up	0.999395	0.999323	
+brighten the display	bri_up	0.995412	0.993522	
+its hard to read the screen outside	bri_up	0.993408	0.989366	
+more brightness	bri_up	0.961275	0.944245	
+my phone screen looks too dim	bri_up	0.955721	0.918097	
+raise screen brightness a bit	bri_up	0.858734	0.807749	
+lower my screen light	bri_down	0.907332	0.832268	
+tone the display down	bri_down	0.982407	0.974842	
+its blinding in the dark	bri_down	0.785827	0.661741	
+less brightness	bri_down	0.991953	0.988397	
+make my phone screen softer	bri_down	0.986234	0.982980	
+the glare is hurting my eyes	bri_down	0.976686	0.965906	
+max out the screen brightness	bri_max	0.989301	0.985598	
+put the display at its brightest	bri_max	0.998511	0.998274	
+brightness at 100 percent	bri_max	0.995441	0.993840	
+crank the brightness to the top	bri_max	0.994424	0.992889	
+highest brightness	bri_max	0.994216	0.991219	
+give me the brightest screen	bri_max	0.994488	0.993508	
+bring the screen brightness all the way down	bri_min	0.971551	0.956923	
+make my display as dim as it goes	bri_min	0.998744	0.998148	
+dimmest setting	bri_min	0.858743	0.790095	
+put the brightness at the minimum	bri_min	0.996080	0.995301	
+screen almost dark	bri_min	0.999094	0.998951	
+least brightness	bri_min	0.997998	0.997552	
+auto brightness on	bri_auto	0.997256	0.997038	
+make the screen brightness adaptive	bri_auto	0.997792	0.997588	
+i want the brightness to change by itself	bri_auto	0.997872	0.997617	
+enable smart brightness	bri_auto	0.995094	0.994405	
+let the display control its own light	bri_auto	0.977757	0.972078	
+switch brightness to automatic	bri_auto	0.993274	0.990054	
+check my battery percentage	battery	0.995932	0.994918	
+how much juice is left	battery	0.996400	0.995810	
+tell me the battery status	battery	0.986867	0.984513	
+is my battery low	battery	0.995984	0.994652	
+how much power does my phone have	battery	0.996569	0.995967	
+how long will the charge last	battery	0.994936	0.993470	
+tell me the ram usage	ram	0.998395	0.997996	
+am i running low on ram	ram	0.998200	0.997014	
+memory status	ram	0.997608	0.997289	
+how much ram is available	ram	0.998675	0.998404	
+show the free memory	ram	0.997460	0.996942	
+are my apps eating all the ram	ram	0.993404	0.990920	
+tell me the storage status	storage	0.997423	0.997124	
+how many gb are free	storage	0.997548	0.997021	
+do i have enough room left	storage	0.996470	0.995572	
+phone storage left	storage	0.991144	0.988264	
+how full is my phone	storage	0.987959	0.984950	
+is there any space on my phone	storage	0.975320	0.967016	
+are we connected to the net	online_check	0.999569	0.999394	
+is the wifi down	wifi	0.515752	0.058053	
+am i getting any signal	online_check	0.996027	0.994558	
+which network am i on	online_check	0.990069	0.988209	
+is my phone connected to the internet	online_check	0.998367	0.998110	
+has the internet dropped	online_check	0.996977	0.996311	
+whats my phone name	phone_model	0.980157	0.973908	
+which android version is this	phone_model	0.998865	0.998670	
+who made this phone	phone_model	0.993450	0.990310	
+show me device details	phone_model	0.960743	0.948186	
+what model is my handset	phone_model	0.997891	0.997435	
+am i using a samsung	phone_model	0.764099	0.729467	
+what hour is it now	time	0.997613	0.997005	
+give me the current time	time	0.983352	0.973884	
+got the time	time	0.999106	0.998910	
+what does the clock say	time	0.998356	0.998063	
+time check	time	0.985161	0.977735	
+whats the date today	date	0.999424	0.999377	
+what day of the week is it	date	0.994451	0.992951	
+which year are we in	date	0.998932	0.998773	
+give me todays date	date	0.997892	0.997582	
+what is the day today	date	0.971908	0.951405	
+do you know what day it is	date	0.485585	0.011446	
+capture this moment	photo	0.989674	0.984350	
+fire up the camera app	photo	0.997689	0.996867	
+shoot a photo of the view	photo	0.956032	0.920727	
+camera	photo	0.717536	0.489085	
+lets take some pictures	photo	0.988920	0.983064	
+i need to scan a document photo	photo	0.522653	0.299296	
+lets take a group selfie	selfie	0.991352	0.985617	
+switch to the selfie camera	selfie	0.997610	0.997354	
+snap a pic of myself	selfie	0.993140	0.992106	
+flip the camera around to face me	selfie	0.923756	0.906370	
+front cam	selfie	0.987930	0.980469	
+make a selfie	selfie	0.999207	0.999090	
+shoot a short clip	video	0.999386	0.999224	
+switch the camera to video	video	0.987764	0.984177	
+lets capture some footage	video	0.991916	0.988131	
+begin filming	video	0.853224	0.734521	
+record the match	video	0.803473	0.615076	
+video camera on	video	0.990330	0.982992	
+start the music player	media_play	0.995639	0.993195	
+lets hear some songs	media_play	0.996611	0.994034	
+carry on with the song	media_play	0.998173	0.997742	
+hit play	media_play	0.995398	0.991238	
+give me some good music	media_play	0.998793	0.998435	
+keep the music going	media_play	0.667104	0.419967	
+freeze the video	media_pause	0.975232	0.966994	
+halt playback	media_pause	0.999048	0.998790	
+cut the song	media_pause	0.995011	0.992620	
+put the music on hold	media_pause	0.980478	0.975050	
+no more songs	media_pause	0.999386	0.999137	
+pause playback for now	media_pause	0.999706	0.999670	
+move on to the next tune	media_next	0.999092	0.998766	
+change the song	media_next	0.985297	0.979862	
+skip it	none	0.995943	0.993118	
+jump to the following track	media_next	0.981961	0.978450	
+i hate this song	media_next	0.999528	0.999427	
+another one	none	0.551243	0.109844	
+take me to the earlier track	media_prev	0.996193	0.995539	
+hear the last song again	media_prev	0.998614	0.997715	
+back 1 song	media_prev	0.999398	0.999265	
+rewind to the prior tune	media_prev	0.997509	0.997200	
+go to the song before this	media_prev	0.987451	0.984840	
+play the song from before	media_prev	0.926131	0.879691	
+queue up believer	media_play_query	0.997572	0.996951	query=believer
+lets listen to arijit singh	media_play_query	0.998770	0.998453	query=arijit singh
+how about some jazz	media_play_query	0.960438	0.943819	query=jazz
+i am in the mood for devotional songs	media_play_query	0.996864	0.996108	query=devotional songs
+find and play bohemian rhapsody	media_play_query	0.995786	0.994978	query=bohemian rhapsody
+throw on relaxing music	media_play_query	0.997026	0.996511	query=relaxing music
+put a timer for half an hour	timer	0.998765	0.998556	dur=half an hour
+i need a timer of 1 hour	timer	0.999028	0.998784	dur=1 hour
+tea timer for 3 minutes	timer	0.988178	0.986383	dur=3 minutes
+count down 45 seconds	timer	0.998270	0.997659	dur=45 seconds
+ping me after 15 minutes have passed	timer	0.998159	0.997179	dur=15 minutes
+20 minute timer	timer	0.987063	0.978560	dur=20 minute
+put an alarm at 6:30 am	alarm	0.999333	0.999206	time=6:30 am
+alarm for tomorrow at 7	alarm	0.988157	0.983129	time=tomorrow at 7
+make sure i wake up at 5 am	alarm	0.999369	0.999216	time=at 5 am
+dont let me oversleep tomorrow at 8	alarm	0.978991	0.970921	time=tomorrow at 8
+create a wake up call for 6	alarm	0.999016	0.998838	time=6
+ring me at 4 30 am	alarm	0.993223	0.991079	time=at 4 30 am
+nudge me to drink water in 2 hours	remind	0.996834	0.995790	task=drink water;time=in 2 hours
+i need a reminder for the gym tomorrow at 6 am	remind	0.983259	0.971424	task=the gym;time=tomorrow at 6 am
+ping me about the assignment tonight at 8	remind	0.985334	0.972934	task=the assignment;time=tonight at 8
+help me remember to buy milk at 5	remind	0.989576	0.984436	task=buy milk;time=at 5
+put a reminder to feed the dog at 7 pm	remind	0.998967	0.998646	task=feed the dog;time=at 7 pm
+tomorrow at 9 remind me to call the bank	remind	0.990772	0.988934	task=call the bank;time=tomorrow at 9
+make a note idea for a new app	note	0.998579	0.998101	note=idea for a new app
+write down meeting moved to friday	note	0.991314	0.985696	note=meeting moved to friday
+keep in mind water bill due on the 10th	note	0.991945	0.988579	note=water bill due on the 10th
+note down tell mom about the trip	note	0.997418	0.997157	note=tell mom about the trip
+put gym timing is 6 am in my notebook	note	0.988339	0.985554	note=gym timing is 6 am
+type this down check the tyre pressure	note	0.997191	0.996943	note=check the tyre pressure
+write onions on my groceries list	shop_add	0.974820	0.965410	item=onions
+include washing powder in the shopping list	shop_add	0.984948	0.975569	item=washing powder
+we are low on coffee put it on my grocery list	shop_add	0.996760	0.995878	item=coffee
+add 5 kg rice to our shopping list	shop_add	0.996507	0.995098	item=5 kg rice
+note toothpaste on my shopping list	shop_add	0.998449	0.998043	item=toothpaste
+stick bananas on the grocery list	shop_add	0.998922	0.998626	item=bananas
+write wash the car on my task list	todo_add	0.990623	0.984793	item=wash the car
+include renew insurance in the to do list	todo_add	0.996669	0.995914	item=renew insurance
+add a todo called study for exam	todo_add	0.988283	0.984962	item=study for exam
+put walk the dog on the chores list	todo_add	0.970937	0.951008	item=walk the dog
+i must submit assignment add it to my todo list	todo_add	0.998174	0.997794	item=submit assignment
+note down send the invoice on my tasks	todo_add	0.958765	0.929537	item=send the invoice
+delete onions from my groceries list	shop_remove	0.995120	0.992666	item=onions
+tick off rice on the shopping list	shop_remove	0.967102	0.943565	item=rice
+scratch coffee off my grocery list	shop_remove	0.998535	0.998339	item=coffee
+we already have butter remove it from the list	shop_remove	0.740134	0.636743	item=butter
+take bananas off the shopping list	shop_add	0.518465	0.047675	item=bananas
+strike tomatoes from my shopping list	shop_remove	0.988349	0.985786	item=tomatoes
+tick off renew insurance on the todo list	todo_remove	0.989604	0.987994	item=renew insurance
+i completed study for exam take it off my to do list	todo_remove	0.993360	0.990758	item=study for exam
+strike pay electricity bill from my tasks	todo_remove	0.998085	0.997628	item=pay electricity bill
+i am done with walk the dog remove it from my list	todo_remove	0.484179	0.227545	item=walk the dog
+scratch send the invoice off the to do list	todo_remove	0.991272	0.989192	item=send the invoice
+check off clean the room on my todo list	todo_remove	0.831104	0.710788	item=clean the room
+show me the groceries list	shop_read	0.994606	0.993778	
+tell me whats in my shopping list	shop_read	0.993344	0.992277	
+which items are on our grocery list	shop_read	0.999260	0.999117	
+go through my shopping list	shop_read	0.984752	0.976856	
+what should i pick up from the store	shop_read	0.550001	0.458973	
+shopping list	shop_read	0.996028	0.994583	
+what is pending on my todo list	todo_read	0.998168	0.997328	
+tell me the chores on my list	todo_read	0.991608	0.989737	
+what do i still need to do	todo_read	0.999146	0.998816	
+go through my tasks	todo_read	0.986332	0.982528	
+do i have anything on my to do list	todo_read	0.991812	0.990532	
+to do list	todo_read	0.980750	0.967665	
+go through my memos	notes_read	0.984964	0.982523	
+do i have any saved notes	notes_read	0.997527	0.996965	
+tell me my last memo	notes_read	0.994685	0.993638	
+what did i jot down earlier	notes_read	0.846203	0.799866	
+let me hear all my notes	notes_read	0.997949	0.997486	
+notes	notes_read	0.882919	0.831821	
+list all the alarms	alarms_show	0.995059	0.993496	
+do i have any alarm set	alarms_show	0.996828	0.996144	
+open the alarm list	alarms_show	0.991610	0.989647	
+cancel my alarm	alarms_show	0.999353	0.999261	
+what time is my alarm	alarms_show	0.998820	0.998594	
+check my alarms	alarms_show	0.999662	0.999568	
+list all the timers	timers_show	0.983854	0.980460	
+do i have any countdown running	timers_show	0.987134	0.984845	
+open the timer list	timers_show	0.995629	0.993725	
+is my timer still going	timers_show	0.998027	0.997799	
+how long is left on my countdown	timers_show	0.990747	0.987689	
+check my timers	timers_show	0.999481	0.999342	
+show me my upcoming reminders	reminders_read	0.899532	0.805964	
+which reminders are pending	reminders_read	0.998823	0.998669	
+list all the reminders	reminders_read	0.991748	0.987673	
+what is next on my reminder list	reminders_read	0.995622	0.995086	
+is there anything i need to remember	reminders_read	0.789211	0.662096	
+reminders	reminders_read	0.947660	0.899147	
+read my schedule for today	calendar_today	0.997991	0.997747	
+which appointments do i have this evening	calendar_today	0.992928	0.991218	
+check my agenda	calendar_today	0.999200	0.998945	
+whats planned for me today	calendar_today	0.996631	0.995651	
+show me todays calendar	calendar_today	0.997249	0.996692	
+am i busy tonight	calendar_today	0.997410	0.996756	
+which appointments do i have tomorrow	calendar_tomorrow	0.995246	0.993912	
+check my agenda for tomorrow	calendar_tomorrow	0.993866	0.992664	
+whats planned for me tomorrow	calendar_tomorrow	0.998959	0.998669	
+how is my day looking tomorrow	calendar_tomorrow	0.995993	0.995450	
+show me tomorrows calendar	calendar_tomorrow	0.993906	0.992431	
+am i busy tomorrow evening	calendar_tomorrow	0.998176	0.997431	
+book team meeting on friday at 10 am	event_add	0.992237	0.989687	event=team meeting on friday at 10 am
+create a calendar event yoga class tomorrow at 7 am	event_add	0.999355	0.999271	event=yoga class tomorrow at 7 am
+block flight to delhi tomorrow morning in my schedule	event_add	0.976953	0.965179	event=flight to delhi tomorrow morning
+add a session called project review on monday	event_add	0.996208	0.994479	event=project review on monday
+mark birthday party on saturday on my calendar	event_add	0.992423	0.991532	event=birthday party on saturday
+new appointment haircut tomorrow at 6 pm	event_add	0.994787	0.994107	event=haircut tomorrow at 6 pm
+step back 1 page	scr_back	0.999506	0.999380	
+hit back	scr_back	0.902413	0.811093	
+get me out of this screen	scr_home	0.745340	0.639902	
+return to the last page	scr_back	0.987614	0.982020	
+back	scr_back	0.999809	0.999699	
+tap the back button	scr_back	0.998902	0.998685	
+show me the launcher	scr_home	0.992563	0.988929	
+get me out of this app	scr_home	0.686519	0.460004	
+press the home button	scr_home	0.994398	0.993388	
+bring me to the main screen	scr_home	0.998890	0.998501	
+minimize everything	scr_home	0.638984	0.336196	
+return home	scr_home	0.998107	0.996527	
+multitasking screen	scr_recents	0.997145	0.996010	
+let me see my recents	scr_recents	0.988744	0.983301	
+which apps have i used recently	scr_recents	0.947554	0.926892	
+hop to the previous app	scr_recents	0.885188	0.817450	
+recent tasks	scr_recents	0.999178	0.999026	
+toggle between apps	scr_recents	0.958981	0.950143	
+drop down the notifications panel	scr_notifs	0.994130	0.992479	
+bring down the notification drawer	scr_notifs	0.995294	0.993895	
+open the notification tray	scr_notifs	0.997154	0.996301	
+pull the status bar down	scr_notifs	0.993334	0.992065	
+reveal the notification area	scr_notifs	0.997804	0.997409	
+notification panel	scr_notifs	0.999122	0.998913	
+tell me my unread notifications	notif_read	0.974210	0.965805	
+has anything come in	notif_read	0.657781	0.457878	
+what is new on my phone	notif_read	0.809325	0.780116	
+go through the pending alerts	notif_read	0.609626	0.253297	
+did i get any messages	notif_read	0.998199	0.997192	
+whats the latest on my notifications	notif_read	0.991015	0.987167	
+bring up the control center	scr_quick	0.998292	0.998105	
+see the quick tiles	scr_quick	0.998763	0.998523	
+drop down the settings shade	scr_quick	0.997242	0.996675	
+quick toggles	scr_quick	0.998722	0.998531	
+reveal the quick menu	scr_quick	0.997371	0.996859	
+access my quick controls	scr_quick	0.999147	0.999042	
+secure this device	scr_lock	0.999007	0.998755	
+screen off	scr_lock	0.991094	0.988728	
+switch off the screen	scr_lock	0.473124	0.245211	
+make the phone go to sleep	scr_lock	0.823206	0.776165	
+lock it up	scr_lock	0.892775	0.851566	
+black out the display	scr_lock	0.997884	0.997553	
+grab a screen capture	scr_shot	0.998238	0.997473	
+snap the screen	scr_shot	0.777514	0.562176	
+save this chat as a screenshot	scr_shot	0.998455	0.998216	
+screenshot this	scr_shot	0.971331	0.946457	
+freeze this view as an image	scr_shot	0.963780	0.957566	
+do a screengrab	scr_shot	0.926507	0.882668	
+swipe the screen down a bit	scr_scroll_down	0.925540	0.911102	
+let me see what is below	scr_scroll_down	0.997599	0.997174	
+keep scrolling	scr_scroll_down	0.995802	0.993364	
+move down the page	scr_scroll_down	0.990362	0.988830	
+take me to the bottom	vol_min	0.761698	0.538540	
+show the rest of the article	scr_scroll_down	0.995508	0.994100	
+swipe the screen up	scr_scroll_up	0.968837	0.957596	
+take me to the beginning	scr_scroll_up	0.998969	0.998801	
+page up	scr_scroll_up	0.999978	0.999976	
+i missed something above scroll back	scr_scroll_up	0.998975	0.998815	
+jump to the top of the page	scr_scroll_up	0.995032	0.994301	
+move up a little	scr_scroll_up	0.550661	0.156227	
+read me the page	scr_read	0.950876	0.930822	
+what do you see on the display	scr_read	0.958822	0.936144	
+describe this screen	scr_read	0.996885	0.996074	
+narrate everything on the screen	scr_read	0.989978	0.984249	
+whats on the screen right now	scr_read	0.718690	0.489458	
+read out the text on this window	scr_read	0.995284	0.991814	
+got any jokes	joke	0.942809	0.914694	
+crack a joke	joke	0.999483	0.999388	
+tell me another one	none	0.786635	0.636414	
+hear something hilarious	joke	0.590796	0.468324	
+entertain me with a pun	joke	0.996775	0.994742	
+1 more joke	joke	0.993000	0.990440	
+share a random fact	fact	0.943517	0.920259	
+teach me something new	fact	0.794060	0.598198	
+learn something amazing	fact	0.991091	0.989628	
+another fact	fact	0.998703	0.998499	
+surprise me with an interesting tidbit	fact	0.992118	0.990716	
+got any weird facts	fact	0.652338	0.372195	
+do a coin toss	coin	0.995898	0.994936	
+let the coin decide	coin	0.994784	0.993793	
+spin a rupee	coin	0.999176	0.998778	
+i need to decide who pays with a coin	coin	0.986533	0.977476	
+call it heads or tails	coin	0.993083	0.991775	
+throw a coin	coin	0.991869	0.990005	
+roll a die	dice	0.998925	0.998487	
+lets play ludo roll the dice	dice	0.997957	0.997476	
+shake the dice	dice	0.993544	0.991181	
+toss the dice again	dice	0.997836	0.997618	
+pick a lucky number from 1 to 6	dice	0.997289	0.996836	
+do a dice roll	dice	0.986386	0.980065	
+howdy	greet	0.996031	0.993910	
+namaskar	greet	0.994251	0.992507	
+hey buddy	greet	0.977569	0.972445	
+are you there	greet	0.915269	0.838678	
+hi again nova	greet	0.884708	0.852872	
+sup	greet	0.999897	0.999879	
+how do you feel today	how_are_you	0.978623	0.959677	
+hows life treating you	none	0.606166	0.242390	
+are you doing alright	how_are_you	0.997206	0.995596	
+hows everything with you	how_are_you	0.991415	0.986760	
+you doing good	how_are_you	0.996349	0.994522	
+how are things nova	how_are_you	0.992911	0.989738	
+well done	thanks	0.395629	0.108422	
+cheers buddy	thanks	0.994477	0.993005	
+you saved me	thanks	0.969439	0.954543	
+that was really helpful	thanks	0.987895	0.985782	
+shukriya	thanks	0.846806	0.704537	
+nicely done	none	0.416669	0.099415	
+introduce yourself	who_are_you	0.973215	0.960765	
+tell me about yourself	who_are_you	0.482283	0.255176	
+who am i speaking to	who_are_you	0.985887	0.982419	
+are you a real person	who_are_you	0.606146	0.221299	
+whats your name	who_are_you	0.987895	0.984879	
+who built you	who_are_you	0.874204	0.762055	
+show me your skills	help	0.997732	0.997301	
+how do i talk to you	help	0.996406	0.995530	
+what are you good at	help	0.955565	0.935338	
+list your features	help	0.995027	0.993274	
+i need some help	help	0.669872	0.515004	
+tell me what you can do	help	0.985626	0.974963	
+come again	repeat	0.984096	0.977633	
+say that once more slowly	repeat	0.998324	0.998105	
+pardon me	repeat	0.996618	0.994521	
+repeat your last answer	repeat	0.996871	0.996548	
+sorry i missed that	repeat	0.991336	0.983769	
+scratch that	dismiss	0.971431	0.959631	
+ignore what i said	dismiss	0.713157	0.566282	
+its nothing	dismiss	0.976686	0.954609	
+i was not talking to you	dismiss	0.998970	0.998844	
+shut up	dismiss	0.990460	0.987479	
+never mind that	dismiss	0.997312	0.996843	
+check a downloaded file for malware	shield_open	0.999770	0.999730	
+run the antivirus	shield_open	0.971427	0.949457	
+is this installer safe to open	shield_open	0.986111	0.978999	
+open the apk scanner	shield_open	0.998265	0.998058	
+check an app for threats	none	0.977547	0.956879	
+use dragon shield	shield_open	0.999246	0.999120	
+verify the url i just copied	shield_clip	0.996266	0.995805	
+scan the copied link	shield_clip	0.998527	0.998307	
+is this copied website safe	shield_clip	0.997018	0.996236	
+test the link on my clipboard	shield_clip	0.994715	0.994105	
+i just copied a link check it	shield_clip	0.995414	0.995094	
+look at the url i pasted	shield_clip	0.997658	0.997435	
+disable the wake phrase	stop_listening	0.997661	0.996787	
+dont listen to me anymore	stop_listening	0.985628	0.980937	
+switch off hey nova	stop_listening	0.984238	0.978496	
+stop paying attention	stop_listening	0.751597	0.675352	
+power down nova	battery_saver	0.699131	0.563180	
+no more listening	stop_listening	0.996398	0.995539	
+who painted the mona lisa	none	0.995356	0.995226	
+why do cats purr	none	0.996483	0.996366	
+how deep is the pacific ocean	none	0.996867	0.996783	
+i am really hungry right now	none	0.999221	0.999179	
+do you know any poems	none	0.991951	0.990504	
+whats your favourite movie	none	0.991339	0.990066	
+my mom texted me this morning	none	0.937487	0.926158	
+i lost my flashlight yesterday	none	0.783310	0.706001	
+order biryani from swiggy	none	0.998243	0.997893	
+switch off the air conditioner	none	0.999005	0.998946	
+change my ringtone	mode_silent	0.528952	0.136997	
+reboot my phone	none	0.964154	0.961918	
+hmm	none	0.987862	0.984496	
+yeah	none	0.513029	0.453011	
+switch it off	none	0.703197	0.595558	
+it was very sunny last week	none	0.623886	0.503431	
+i clicked a photo of the sunset yesterday	none	0.738273	0.538024	
+email priya about the meeting	none	0.589342	0.223468	
+book a table for 2 tonight	todo_remove	0.257606	0.074980	item=a
+erase everything on my phone	none	0.967353	0.960751	
+population of india	none	0.996744	0.996454	
+i left my umbrella at the office	none	0.994898	0.993021	
+what a terrible day	none	0.999187	0.999134	
+he called me 3 times	none	0.996422	0.996238	
+pay my rent using paytm	none	0.996113	0.994810	
+uninstall facebook	none	0.999835	0.999811	
+how do i tie a tie	none	0.873887	0.764093	
+clear my browser history	none	0.853897	0.846323	
+subscribe to our channel and hit the bell icon	none	0.997822	0.997749	
+the minister announced the new policy today	none	0.999017	0.998972	
+i have to go to the gym	navigate	0.531302	0.341113	place=the gym
+tomorrow is a holiday	none	0.994334	0.992433	
+you are very funny	none	0.972403	0.965874	
+which team won the match	none	0.996917	0.996548	
+how many planets are in the solar system	none	0.996874	0.996249	
+share this video on whatsapp	none	0.779100	0.659391	
+report this account	none	0.998194	0.998123	
+download the pdf	shield_open	0.961551	0.949336	
+my alarm clock stopped working last week	alarms_show	0.799249	0.763090	
+the screen of my old phone is cracked	none	0.515892	0.401134	
+that phone is really cheap	none	0.937332	0.926782	
+ask the driver to wait	none	0.998219	0.998118	
+start it	none	0.988769	0.984505	
+carry on	media_play	0.997858	0.997019	
+sing	none	0.999688	0.999654	
+are you sleeping	dnd_off	0.694966	0.574474	
+where is the eiffel tower	none	0.997605	0.997448	
+that movie was really boring	none	0.997282	0.996395	
+write a poem about the rain	none	0.987551	0.984681	
+make me a sandwich	none	0.972110	0.967417	
+lock the front door	none	0.997230	0.996944	
+learn guitar	search_web	0.996128	0.994020	query=learn guitar
+to be or not to be	none	0.328236	0.152206	
+the flashlight is on the shelf	none	0.877321	0.845218	
+she is calling her mother	none	0.980964	0.979457	
+i read 3 books this week	none	0.981873	0.979766	
+the timer on the oven is broken	none	0.966240	0.949282	
+how are the kids	how_are_you	0.898044	0.841368	
+see you later	none	0.999240	0.998854	
+what is the meaning of life	none	0.997806	0.997458	
+translate good morning to french	none	0.961394	0.943588	
+who is the president of france	none	0.992607	0.992317	
+my friend plays the guitar	none	0.230499	0.066773	
+the battery factory is closed	none	0.995456	0.994764	
+bring me a glass of water	none	0.472216	0.407015	
+check the oven	none	0.942279	0.909797	
+i am going to the market	navigate	0.653655	0.503663	place=the market
+the sky is full of stars	none	0.999351	0.999264	
+they are watching a movie	none	0.996796	0.995926	
+put the keys on the table	note	0.623014	0.310483	note=the keys on the table
+how much is this shirt	none	0.850607	0.824385	
+wake up the baby	none	0.996123	0.995392	
+send my regards to your family	none	0.838753	0.795862	
+i will take a nap	stop_listening	0.754549	0.690156	
+take care of yourself	stop_listening	0.795772	0.735368	
+set the table for dinner	todo_remove	0.542758	0.270973	item=dinner
+open the window	scr_back	0.241874	0.030373	
+close the door	remind	0.669415	0.383199	task=door
+the music in this cafe is lovely	none	0.753764	0.693845	
+call it a day	none	0.777668	0.665344	
+can we meet at 5	event_add	0.667671	0.611991	event=meet at 5
+what are you doing this weekend	how_are_you	0.945049	0.936646	
+i dont know what to eat	help	0.659055	0.357369	
+the news today is depressing	none	0.963488	0.956033	
+stop the bus	none	0.633013	0.558689	
+my brother plays cricket every sunday	none	0.965825	0.956869	
+take the next left	scr_scroll_down	0.963073	0.958665	
+pass me the salt	navigate	0.299166	0.176248	place=salt
+pick uh up the call	call_answer	0.994885	0.994123	
+phone is ringing pick it up	call_answer	0.990269	0.988455	
+dont want to talk 2 him uh	call_end	0.881045	0.852296	
+drop the all	vol_down	0.902255	0.866862	
+switch to so the loud speak	speaker_on	0.949237	0.931330	
+let others hear the call	speaker_on	0.979747	0.977429	
+make call private	speaker_off	0.993777	0.992257	
+go back 2 a normal receiver	speaker_off	0.994434	0.993016	
+put the phone off speaker like	speaker_off	0.991473	0.988589	
+i dont need speak anymore	stop_listening	0.331858	0.105864	
+get rahul on phone	call	0.943363	0.930099	name=rahul
+put me through to and amit	call	0.996474	0.994969	name=amit
+shoot a text to neha saying happy birehday	sms	0.873634	0.804519	msg=happy birehday;name=neha
+write a message for sneha saying see so you tomorrow	sms	0.878241	0.832644	msg=see so you tomorrow;name=sneha
+inform boss via sms that i am running late and	sms	0.993791	0.992226	msg=i am running late;name=boss
+send an sms didi saying thanks	sms	0.999052	0.998850	msg=thanks;name=didi
+ping neha whats on app saying see you tomorrow	whatsapp	0.907920	0.889563	msg=see you tomorrow;name=neha
+tail sneha sneha through whatsapp that i reached home	whatsapp	0.861429	0.827113	msg=i reached home;name=sneha sneha
+go oh to my watts app conversation with a didi	none	0.500961	0.026057	
+jump 2 netflix	open_app	0.995292	0.991751	
+find me best bdget laptops	search_web	0.830502	0.722166	query=best bdget laptops
+do a surge for pizza recipe	search_web	0.995851	0.995146	query=pizza recipe
+browse on line for online yoga classes	search_web	0.996424	0.994613	query=online yoga classes
+guide me to central the mall	navigate	0.996630	0.995748	place=central the mall
+set the um destination phoenix mall	navigate	0.997443	0.997197	place=phoenix mall
+drive me to bandra and west	navigate	0.984240	0.972523	place=bandra and west
+show the fastest fastest route to jaipur	navigate	0.963093	0.952569	place=jaipur
+wheere uh is the closest bank	nearby	0.882032	0.863171	place=bank
+looking for a gym near near my locations	nearby	0.970886	0.964694	place=gym near
+how the hot is it outside	weather	0.771460	0.735893	
+tell me the forecast for london london	weather	0.940515	0.906149	city=london london
+should i carry a jacket night	none	0.557575	0.261997	
+give me weather update	weather	0.998118	0.997635	
+how cold will it be tomorrow shimla	weather_tomorrow	0.995982	0.994913	city=shimla
+wether for the next day	weather_tomorrow	0.997109	0.996235	
+his it going to be sunny to morrow	weather_tomorrow	0.996450	0.995336	
+to morrow temperature in goa	weather_tomorrow	0.997005	0.995883	city=goa
+should i carry an umbrella to morrow	weather_tomorrow	0.995754	0.994475	
+give me some facts about mount everest the	wiki	0.724485	0.460832	topic=mount everest
+brief me on learning machine	wiki	0.981026	0.971324	topic=learning machine
+history of the taj a mahal	wiki	0.996787	0.995392	topic=the taj a mahal
+fire up my phone right	bri_up	0.445806	0.206125	
+its pitch pitch black around here	nearby	0.258576	0.093839	place=black
+give give me some a light	torch_on	0.985400	0.980973	
+turned the torch on so	none	0.410443	0.054611	
+enable flashlight	torch_on	0.988861	0.985561	
+enough light uh now	torch_off	0.996313	0.995842	
+put uh the phone light out	torch_off	0.993895	0.989125	
+turn the led late off	torch_off	0.740811	0.673487	
+i need to join a um fi wi network	wifi	0.985913	0.984753	
+take take me to uh the wifi page	wifi	0.909814	0.874046	
+show me bluetooth devices and	bluetooth	0.994768	0.992600	
+look for near by bluetooth devices	bluetooth	0.997741	0.997145	
+switch on mobile internet	mobile_data	0.996858	0.994927	
+toggle the cellular like	mobile_data	0.984878	0.981095	
+disable disable all wireless connections	airplane	0.987375	0.980393	
+shaare my data with a friend	hotspot	0.988133	0.983091	
+enable portable hot spot	hotspot	0.999196	0.998965	
+tether oh my pc to my phone	hotspot	0.998904	0.998544	
+enable location semvices	location_settings	0.831913	0.686855	
+let maps use my my location a	location_settings	0.991332	0.989722	
+switch off low power mood	battery_saver	0.978418	0.975224	
+put phone in power saving mode	battery_saver	0.993793	0.991888	
+switch switch on on dont disturb mood	dnd_on	0.978929	0.964890	
+i am free now let calms through	dnd_off	0.915415	0.886443	
+make and the phone noiseless	mode_silent	0.992851	0.991628	
+im meeting keep it silent	mode_silent	0.928401	0.895925	
+switch the sounds profile uh to silence	mode_silent	0.983491	0.972882	
+disable disable the ringing	mode_silent	0.941558	0.892159	
+keep keep my phone buzzing the instead of ringing	mode_vibrate	0.629494	0.506868	
+get phone out of vibrate mode	mode_normal	0.999035	0.998667	
+restore the ringtune	none	0.493182	0.237427	
+back normal sound profile	mode_normal	0.998493	0.997620	
+increase the all	vol_up	0.959682	0.934928	
+is hurting ears	vol_down	0.974641	0.954063	
+crank sounnd that top	vol_max	0.912812	0.888005	
+volume percent 100	vol_max	0.947660	0.928325	
+max out the the volume	vol_max	0.977369	0.970207	
+as quiet as possible and	vol_min	0.959771	0.930855	
+put the audios at the minimum	vol_min	0.985036	0.977675	
+drop the sound to 0 like	vol_min	0.925409	0.883328	
+silence speaker	mute	0.516172	0.332375	
+un speaker	speaker_on	0.905338	0.840548	
+restore volume	unmute	0.996394	0.995535	
+hear it oh again	unmute	0.487840	0.381587	
+get the audios back	unmute	0.967175	0.957023	
+its hard to read the screen outside like	bri_up	0.992611	0.989280	
+lower my screen lights	bri_down	0.766637	0.711069	
+its the blinding in the dark	bri_down	0.779657	0.660192	
+make my phone phone screen softer	bri_down	0.960565	0.940205	
+the glare hurting my eyes	bri_down	0.990075	0.985364	
+max out the screen nest	bri_max	0.995859	0.994785	
+bring the screen brightness uh all that way um down	bri_min	0.380238	0.132633	
+make my display as dim like as it goes	bri_min	0.998402	0.997613	
+put the brightness at a minimum	bri_min	0.995409	0.994588	
+auto brightness	bri_auto	0.997352	0.996950	
+make the screen nest adaptive	bri_auto	0.998767	0.998631	
+i want brightness to to change by itself	bri_auto	0.995875	0.995263	
+switch brightness automatic	bri_auto	0.994216	0.990601	
+tell me the battey status	none	0.652722	0.416457	
+tell me that ram usage	ram	0.977335	0.973490	
+are my apps eatinng all ram	ram	0.981100	0.975965	
+tell me the storage a status	storage	0.993678	0.992748	
+his the wifi down	wifi	0.524145	0.075580	
+which network am on	online_check	0.748765	0.647938	
+which android version is so	phone_model	0.998174	0.997827	
+show oh me device details	phone_model	0.933076	0.905223	
+am using a samsung	phone_model	0.632349	0.543502	
+tell the time	time	0.980116	0.962287	
+what um day of the week is it	date	0.988236	0.985532	
+what is day today	date	0.992538	0.988060	
+you know what day it is	date	0.540946	0.099398	
+fire up uh a camera app	photo	0.993674	0.991788	
+shoot a photo of the like view	photo	0.973330	0.959632	
+lets take some pictures like	photo	0.951397	0.913112	
+i need scan to a document a photo	photo	0.691504	0.612419	
+flip the camera around face me	selfie	0.971910	0.965827	
+make a self e	selfie	0.999162	0.998998	
+switch the camera uh to video	video	0.989587	0.987749	
+record match the	none	0.983596	0.970052	
+video camera	video	0.851855	0.709758	
+carry on with the song like	media_play	0.998097	0.997672	
+give me some good muse	media_play	0.999234	0.998981	
+put a music on hold	media_pause	0.986343	0.983239	
+no songs more	media_pause	0.918601	0.896702	
+pause playback now	media_pause	0.999125	0.999044	
+take to the earlier earlier track	media_prev	0.998012	0.997484	
+hear the last sing again	media_prev	0.895959	0.856178	
+rewind the to prior tune	media_prev	0.986126	0.983155	
+go to the song before before so this	media_prev	0.995741	0.994920	
+queue believer	media_play_query	0.999626	0.999554	query=believer
+i am uh in the mood for devotional songs	media_play_query	0.995227	0.993811	query=devotional songs
+put a time r 4 half an hour	timer	0.999054	0.998772	dur=4 half an hour
+tea timer timer for 3 minutes	timer	0.992195	0.989986	dur=3 minutes
+counnt down 45 seconds	timer	0.990459	0.988944	dur=45 seconds
+20 minute oh timer	timer	0.984843	0.974926	dur=20 minute
+dont let me oversleep morrow 8	alarm	0.843731	0.784896	time=morrow 8
+create a wake a up call for 6	alarm	0.996645	0.995891	time=6
+i need a uh reminder for a gem to morrow at 6 am	alarm	0.486499	0.208937	time=to morrow at 6 am
+ping about the assignment tonight at 8	remind	0.971152	0.949482	task=the assignment;time=tonight at 8
+put a reminder to feed feed the dog 7 at pm	remind	0.999462	0.999318	task=feed feed the dog;time=7 at pm
+make the idea note for a new app	note	0.993693	0.991631	note=for a new app
+keep in mind water bill due on 10th	note	0.986376	0.979700	note=water bill due on 10th
+note uh down tall mom about the trip	note	0.989897	0.988311	note=tall mom about the trip
+put gym timing if 6 am in my notebook	note	0.945632	0.932365	note=gym timing if 6 am
+write like onions my groceries list	shop_add	0.581195	0.300906	item=onions
+add 5 kg rice our shopping list	shop_add	0.994582	0.992208	item=5 kg rice
+note toothpaste on my chopping list	shop_add	0.998101	0.997763	item=toothpaste
+write wash a car my task list	todo_add	0.946701	0.918758	item=wash a
+a add uh todo caled study exam	todo_add	0.886261	0.854582	item=study exam
+take bananas off shopping list	shop_remove	0.699893	0.410016	item=bananas
+tick off renew insurance the todo uh list	todo_remove	0.990246	0.988511	item=renew insurance
+completed study for exam take it off the to do list	todo_remove	0.992649	0.990870	item=study for exam
+scratch send the invoice off the todo list	todo_remove	0.993233	0.991864	item=send the invoice
+check off clean the room on my todo list like	todo_remove	0.659263	0.371569	item=clean the room
+which items are own our grocery list	shop_read	0.999432	0.999321	
+what what should i pick from the the store	shop_read	0.382429	0.238936	
+shopping lists	shop_read	0.993659	0.989678	
+what do still need to	todo_read	0.831819	0.743753	
+go through a my tasks	todo_read	0.996645	0.995837	
+do i have anything on my todo lost	todo_read	0.978193	0.970233	
+to list	none	0.999530	0.999354	
+go thrugh my memos	notes_read	0.913001	0.891681	
+tail me my last memo	notes_read	0.947759	0.932822	
+notes like	notes_read	0.730451	0.538056	
+do so have any alarm set	alarms_show	0.986443	0.982403	
+what time is the my alarm	alarms_show	0.996197	0.995220	
+open a timer list	timers_show	0.989739	0.983732	
+reminders uh	reminders_read	0.995970	0.994404	
+which appointments do i have have this evening	calendar_today	0.990651	0.987930	
+am i busy tsnight	calendar_today	0.974866	0.970308	
+which appointments i have tomorrow	calendar_tomorrow	0.994645	0.993165	
+whats planned for tomorrow	calendar_tomorrow	0.999134	0.999040	
+how my day looking to morrow	calendar_tomorrow	0.999377	0.999183	
+am i busy tomorrow tomorrow evening	calendar_tomorrow	0.997604	0.996923	
+book team team meeting and friday at 10 am	event_add	0.846321	0.748405	event=team team meeting and friday at 10 am
+create calendar event yoga class to morrow at 7 am	event_add	0.999032	0.998827	event=yoga class to morrow at 7 am
+add a session called um project review monday	event_add	0.993683	0.990064	event=project review monday
+new appointment haircut to at morrow 6 pm	event_add	0.995415	0.994792	event=haircut to at morrow 6 pm
+get me like out of this screen	scr_home	0.412896	0.066889	
+return the last page	scr_back	0.996485	0.995212	
+get me out of this this app	scr_home	0.605173	0.497976	
+let me see my resents	calendar_today	0.824687	0.784586	
+hop to previous app	scr_recents	0.690702	0.538858	
+down bring a notification drawer	scr_notifs	0.978631	0.970830	
+open open the notification tray	scr_notifs	0.990708	0.987165	
+tell unread notifications	notif_read	0.989907	0.987116	
+what is new an my phone	notif_read	0.508644	0.419436	
+go through that pending alerts	notif_read	0.656534	0.330883	
+did i any get messages	notif_read	0.964843	0.955250	
+whats the latest and my notifications	notif_read	0.991879	0.988607	
+up bring the control center	scr_quick	0.996884	0.996473	
+drop down the settings um shade	scr_quick	0.994226	0.993128	
+access quick controls	scr_quick	0.998332	0.997891	
+secure device	scr_lock	0.998811	0.998625	
+screen of	none	0.641558	0.509779	
+make the phone go to like sleep	scr_lock	0.648620	0.584417	
+lock up	scr_lock	0.993963	0.992989	
+grab a screens capture	scr_shot	0.945651	0.901568	
+screen shot this	scr_shot	0.999271	0.999072	
+take me to bottom	vol_min	0.974673	0.955997	
+swipe the screen so up	scr_scroll_up	0.690711	0.503334	
+whats on the screen oh right now	scr_read	0.570218	0.370790	
+read out the text this window	scr_read	0.978186	0.964740	
+tell me another and 1 oh	fact	0.251793	0.065772	
+teach like me something new	fact	0.564206	0.170686	
+learn learn something amazing amazing	fact	0.953849	0.938450	
+spin a rupee rupee	coin	0.990987	0.982808	
+throw and a coin	coin	0.994805	0.993878	
+rolled a die	dice	0.986772	0.982596	
+lets played ludo roll the dice	dice	0.768626	0.560046	
+shake a dice	dice	0.995863	0.994661	
+pick the lucky number from 1 to 6	dice	0.995052	0.993792	
+do so a dice roll	dice	0.984962	0.979850	
+are are you doing alright	how_are_you	0.997059	0.996082	
+hows hows everything with you the	how_are_you	0.984782	0.974309	
+was that really helpful	thanks	0.935762	0.927411	
+who the am i speaking to	who_are_you	0.718291	0.543495	
+are you a um real person	who_are_you	0.684989	0.389946	
+who built you like	who_are_you	0.813070	0.658660	
+show your me skills	help	0.925698	0.858111	
+what are oh good at	help	0.568562	0.439563	
+come again the	none	0.474482	0.092451	
+say that say once more slowly	repeat	0.998400	0.998113	
+ignore what said	repeat	0.530768	0.271957	
+check downloaded file um for the malware	shield_open	0.998673	0.998499	
+test the link on uh my clipboard	shield_clip	0.996385	0.995994	
+i just just copied a link check it uh	shield_clip	0.994385	0.993970	
+look at the url pasted	shield_clip	0.997895	0.997731	
+no more listening listening	stop_listening	0.998652	0.998377	
+whats your favourite movie and	none	0.994671	0.993894	
+order uh biryani from swiggy	none	0.998281	0.997992	
+i clicked photo of sunset yesterday	none	0.680838	0.432282	
+email the priya about the meeting	note	0.814275	0.683774	note=email the priya about the meeting
+book a table for 2 night	event_add	0.293118	0.103329	event=2
+population india	none	0.998318	0.998130	
+he called me oh 3 times uh	none	0.949248	0.944548	
+how do i tie a a tie	none	0.872829	0.764750	
+subscribe to our channel hit the bell icon	none	0.998306	0.998246	
+the minister announced the the new policy today	none	0.999114	0.999078	
+i have to go 2 the gym	navigate	0.545341	0.357319	place=the gym
+which team won that match	none	0.997211	0.996977	
+how many planets are are in the solar system	none	0.994474	0.993623	
+share this video on whats app	none	0.626224	0.489275	
+that phone is really cheap cheap	none	0.825329	0.740473	
+lock that front door	none	0.995998	0.995677	
+the flash light is the shelf	none	0.761234	0.668789	
+who is the of president france	none	0.991548	0.991221	
+friend plays the guitar	none	0.604286	0.479119	
+that battery factory is closed	none	0.993698	0.992850	
+i am going a to the market	navigate	0.594303	0.320293	place=the market
+sky if full of stas	none	0.393003	0.309644	
+weak up the baby	none	0.998623	0.998402	
+take care of and yourself	stop_listening	0.618408	0.513147	
+set table for dinner	none	0.288269	0.000090	
+the music in this cafe um is lovely	none	0.584041	0.484742	
+call it uh day	none	0.906925	0.854427	
+can uh we meet at 5	event_add	0.522909	0.417529	event=meet at 5
+what are you doing weekend this	how_are_you	0.954931	0.942094	
+i dont know what the to eat	none	0.972246	0.958699	
+my brother and plays cricket every sunday	none	0.948643	0.935600	
+take next left	scr_scroll_down	0.726488	0.693553	

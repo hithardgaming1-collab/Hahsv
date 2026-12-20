@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dragon Shield's icon. Designed in Figma on a 512 grid, scaled to sit inside the adaptive-icon safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+    <group
+        android:pivotX="256"
+        android:pivotY="256"
+        android:scaleX="0.76"
+        android:scaleY="0.76">
+        <!-- outer ember glow -->
+        <path
+            android:pathData="M256 60C207 88 154 104 98 110V245C98 339 161 408 256 452C351 408 414 339 414 245V110C358 104 305 88 256 60Z"
+            android:strokeAlpha="0.14"
+            android:strokeColor="#FFFF6A1F"
+            android:strokeLineJoin="round"
+            android:strokeWidth="32" />
+        <!-- shield body -->
+        <path
+            android:fillColor="#FF1C1114"
+            android:pathData="M256 60C207 88 154 104 98 110V245C98 339 161 408 256 452C351 408 414 339 414 245V110C358 104 305 88 256 60Z"
+            android:strokeColor="#FFFF6A1F"
+            android:strokeLineJoin="round"
+            android:strokeWidth="16" />
+        <!-- faint dragon scales -->
+        <path
+            android:pathData="M160 145C160 161.667 170.667 174.333 192 183C213.333 174.333 224 161.667 224 145C224 161.667 234.667 174.333 256 183C277.333 174.333 288 161.667 288 145C288 161.667 298.667 174.333 320 183C341.333 174.333 352 161.667 352 145"
+            android:strokeAlpha="0.18"
+            android:strokeColor="#FFFF6A1F"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:strokeWidth="4" />
+        <path
+            android:pathData="M128 199C128 215.667 138.667 228.333 160 237C181.333 228.333 192 215.667 192 199C192 215.667 202.667 228.333 224 237C245.333 228.333 256 215.667 256 199C256 215.667 266.667 228.333 288 237C309.333 228.333 320 215.667 320 199C320 215.667 330.667 228.333 352 237C373.333 228.333 384 215.667 384 199"
+            android:strokeAlpha="0.18"
+            android:strokeColor="#FFFF6A1F"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:strokeWidth="4" />
+        <path
+            android:pathData="M160 309C160 325.667 170.667 338.333 192 347C213.333 338.333 224 325.667 224 309C224 325.667 234.667 338.333 256 347C277.333 338.333 288 325.667 288 309C288 325.667 298.667 338.333 320 347C341.333 338.333 352 325.667 352 309"
+            android:strokeAlpha="0.18"
+            android:strokeColor="#FFFF6A1F"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:strokeWidth="4" />
+        <path
+            android:pathData="M192 363C192 379.667 202.667 392.333 224 401C245.333 392.333 256 379.667 256 363C256 379.667 266.667 392.333 288 401C309.333 392.333 320 379.667 320 363"
+            android:strokeAlpha="0.18"
+            android:strokeColor="#FFFF6A1F"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:strokeWidth="4" />
+        <!-- check mark -->
+        <path
+            android:pathData="M166 254L227 315L346 196"
+            android:strokeColor="#FFFFC24B"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:strokeWidth="38" />
+    </group>
+</vector>

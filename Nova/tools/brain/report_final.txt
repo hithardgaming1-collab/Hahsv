@@ -1,0 +1,16 @@
+DEV  top-1 all / commands: clean 0.948 / 0.971   noisy 0.914 / 0.935
+thresholds written: 0.5 0.9
+
+thresholds in file: low 0.50  high 0.90
+dev clean              n=441   commands: auto-ok  76.0%  ask-ok  20.1%  silent   1.8%  ask-wrong  1.3%  AUTO-WRONG  0.8%  | none(57): ok  87.7%  ask 10.5%  AUTO  1.8%
+dev noisy              n=1321  commands: auto-ok  69.1%  ask-ok  22.8%  silent   5.7%  ask-wrong  1.5%  AUTO-WRONG  0.9%  | none(171): ok  88.3%  ask  9.4%  AUTO  2.3%
+
+TEST top-1 all / commands: clean 0.940 / 0.967   noisy 0.903 / 0.925
+TEST clean             n=664   commands: auto-ok  73.8%  ask-ok  21.5%  silent   3.3%  ask-wrong  1.2%  AUTO-WRONG  0.2%  | none(88): ok  79.5%  ask 14.8%  AUTO  5.7%
+TEST noisy             n=1992  commands: auto-ok  67.0%  ask-ok  23.7%  silent   6.8%  ask-wrong  2.4%  AUTO-WRONG  0.2%  | none(264): ok  83.0%  ask 11.4%  AUTO  5.7%
+test intents with mistakes: {'none': ['mode_silent', 'todo_remove', 'navigate', 'shield_open', 'alarms_show', 'media_play', 'dnd_off', 'search_web', 'how_are_you', 'navigate', 'note', 'stop_listening', 'stop_listening', 'todo_remove', 'scr_back', 'remind', 'event_add', 'how_are_you', 'help', 'scr_scroll_down', 'navigate'], 'media_next': ['none', 'none'], 'sms': ['none'], 'open_app': ['none'], 'weather': ['none'], 'torch_on': ['nearby'], 'dnd_off': ['scr_notifs'], 'vol_up': ['vol_min'], 'vol_down': ['none'], 'mute': ['media_pause'], 'online_check': ['wifi'], 'shop_remove': ['shop_add'], 'scr_back': ['scr_home'], 'scr_scroll_down': ['vol_min']}
+
+SLOTS (given the right intent) exact match on hand-annotated dev+test phrases: 198 / 200 = 99.0%
+  per intent: {'call': '10/10', 'sms': '10/10', 'whatsapp': '10/10', 'open_app': '9/10', 'search_web': '10/10', 'navigate': '10/10', 'nearby': '10/10', 'weather': '10/10', 'weather_tomorrow': '10/10', 'wiki': '10/10', 'media_play_query': '10/10', 'timer': '10/10', 'alarm': '10/10', 'remind': '10/10', 'note': '10/10', 'shop_add': '10/10', 'todo_add': '10/10', 'shop_remove': '10/10', 'todo_remove': '10/10', 'event_add': '9/10'}
+   MISS open_app | open whatsapp | gold {'app': 'whatsapp'} | got {}
+   MISS event_add | i have an interview at 11 am add it to my calendar | gold {'event': 'interview at 11 am'} | got {'event': 'at 11 am'}

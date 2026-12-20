@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nova</string>
+    <string name="dragon_name">Dragon Launcher</string>
+    <string name="shield_name">Dragon Shield</string>
+    <string name="accessibility_description">Lets Nova go home or back, scroll, tap buttons, type and read the screen aloud when you ask by voice. Nova ignores everything else on screen and never sends screen content anywhere.</string>
+</resources>
